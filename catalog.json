@@ -1,6 +1,261 @@
 {
   "videos": [
     {
+      "id": 695,
+      "message_id": 695,
+      "uid": "telegram:-1003789866860:695",
+      "channel_id": -1003789866860,
+      "title": "Пока одни ищут оправдания, другие работают над собой. У меня нет конкуренции в пять часов утра, когда я еду за город и бегаю по берегу Волги. Нет конкуренции в шесть утра, когда я ",
+      "caption": "Пока одни ищут оправдания, другие работают над собой. У меня нет конкуренции в пять часов утра, когда я еду за город и бегаю по берегу Волги. Нет конкуренции в шесть утра, когда я зимой погружаюсь в ледяную воду. Нет конкуренции, когда в свой день рождения я пробежал 31 километров. Нет конкуренции, когда пять раз в неделю я прихожу в спортзал. И когда меня спрашивают: «Зачем ты себя насилуешь?» — люди просто не понимают, что для меня это не насилие над собой, а удовольствие, свобода и ощущение полноты жизни. Мой единственный соперник — я вчерашний. Путь Мирного Воина. Мой.",
+      "date": "2026-11-28T20:17:42+00:00",
+      "url": "https://t.me/masik2977/695",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/695.jpg?v=8ac662356ba61b8f",
+      "categories": [
+        "talk"
+      ],
+      "status": "published",
+      "source": "public_channel",
+      "source_identity": {
+        "uid": "telegram:-1003789866860:695",
+        "root_post": "masik2977/695",
+        "date_url": "https://t.me/masik2977/695",
+        "media_urls": [
+          "https://t.me/masik2977/695"
+        ],
+        "caption_sha256": "5594fc678cfdcc440ec43f49ba96b012e6f79c720c2b851ad20951ef2e5b36c6",
+        "verified": true
+      },
+      "thumbnail_owner_uid": "telegram:-1003789866860:695",
+      "thumbnail_url_sha256": "e415d9864b8269615670a5cbee9aa400bf84c601b3b6f0baa98fea0f3725f248",
+      "integrity_issues": [],
+      "classification": {
+        "version": "identity-multilabel-v4",
+        "engine": "speech-frames-description-v5",
+        "decision_version": "topic-evidence-v6",
+        "method": "local_whisper_clip_frames_and_description",
+        "reason": "multimodal_evidence",
+        "primary": "talk",
+        "suggested_categories": [
+          "talk"
+        ],
+        "confidence": 0.66,
+        "confidence_kind": "uncalibrated_evidence_score",
+        "speech_topics": [],
+        "visual_actions": [
+          "talking"
+        ],
+        "topic_scores": {
+          "food": 0.0,
+          "train": 0.0,
+          "run": 0.0,
+          "swim": 0.27880000000000005,
+          "philosophy": 0.0,
+          "path": 0.0,
+          "talk": 0.66
+        },
+        "topic_sources": {
+          "food": [],
+          "train": [],
+          "run": [],
+          "swim": [
+            "description"
+          ],
+          "philosophy": [],
+          "path": [],
+          "talk": [
+            "narration",
+            "frames:talking"
+          ]
+        },
+        "speech_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          }
+        },
+        "description_evidence": {
+          "food": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "еду"
+            ]
+          },
+          "train": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "спортзал"
+            ]
+          },
+          "run": {
+            "hits": 2,
+            "distinct": 1,
+            "sentences": 2,
+            "score": 0.4,
+            "terms": [
+              "бегаю",
+              "пробежал"
+            ]
+          },
+          "swim": {
+            "hits": 2,
+            "distinct": 2,
+            "sentences": 1,
+            "score": 0.41000000000000003,
+            "terms": [
+              "ледяную воду",
+              "погружаюсь"
+            ]
+          },
+          "philosophy": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "жизни"
+            ]
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          }
+        },
+        "action_evidence": {
+          "running": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0578,
+            "established": false
+          },
+          "gym_exercise": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.149,
+            "established": false
+          },
+          "swimming": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0195,
+            "established": false
+          },
+          "juice_preparation": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0147,
+            "established": false
+          },
+          "pouring_drinking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0607,
+            "established": false
+          },
+          "eating_cooking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1225,
+            "established": false
+          },
+          "talking": {
+            "supported_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "fraction": 1.0,
+            "mean_score": 0.4387,
+            "established": true
+          },
+          "other": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1371,
+            "established": false
+          }
+        },
+        "review_reasons": [],
+        "text_sha256": "773788f2c939d79e6efe299ee9926de4755d7dcf0f42b46b0dce0e4f22f93b99"
+      },
+      "thumbnail_origin": {
+        "kind": "own_video_frame",
+        "video_sha256": "74503638816f5374acdf7755a79671eabc2a5bc802ed1e4e70a9afa7810ca93e",
+        "time": 27.508
+      }
+    },
+    {
       "id": 693,
       "message_id": 693,
       "uid": "telegram:-1003789866860:693",
@@ -25681,7 +25936,7 @@
       "caption": "Среда. Спортзал, и мышцы ноют, Спина работает... Зачёт! А я весь потный и довольный, Ведь каждый шаг меня ведёт К себе сильнее, чем вчера, К лучшей версии меня. И продолжается полёт! 🔥 А завтра новый день придёт... Ну что, четверг, посмотрим, что нас ждёт!? 😄💪",
       "date": "2026-07-01T13:01:42+00:00",
       "url": "https://t.me/masik2977/270",
-      "thumbnail": "https://cdn4.telesco.pe/file/BkYgKAXZ0F7mx8O_flfJY-2bXw_-gtcagqqhuJ7GXujIrFRe6Js5HLJrEWIt3lfcdE_bFjq0fqfV6cOqMIB7z_Gfpf06x9FJ2-siAM8S_-rpvrdUa7795ejV3_X7rxaXhpIuX3AYV8cmhB7gBVUd6nUkO_amKbsJpIpzChZMrpK37SdLQu4RBF5cPEGJ3sgobSgMQWLYV-NYMDUmNzK3ZcXcFRkZI2muTp-JUrew2x_0I3IPf9S2kCJGyTKfhwdlYe3E55HGMIVwlrSi3OOcx-ZNOl5rKEdvwnhgmCwbBFzUXj42J-EJL4ltcxUatPVqdxbU6fsuMPJHXxACGYcLhg",
+      "thumbnail": "https://cdn4.telesco.pe/file/A4raEVy7sRazwMVYrg8OULJbwpmXJ_v__XIdBRQdqOWwV8G3pygwtoFb--TuqCkguMGQQ0GEy-wwOY8Cvgebib09Cz7rhGNKfTEGRbt4gmk9oyHbd39Mqgi1OPX3FgKk9kIZ9NVnNOT6CM1nM1naqN7_JvRvESxBYJa17jmV2VIM2raExN0y21UVlSV-VozZq9AIe-MHxvI24tZjzzjAZwEghjtwM0PIhu6zz-2aVat6bEq0yqD0HC5KReWHPLq7EDrfed_8-2KuSeHsYVMpHgl0r9rH90CRYIJQ_wv2UYdsbdSgQSB1zD8-MlKanXdv_m1EpoawrqDF4R_875LINQ",
       "categories": [
         "train"
       ],
@@ -25698,7 +25953,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:270",
-      "thumbnail_url_sha256": "c737d5197d2bbc0446282b03f7f962777eabc02b6436327f869dd92c103c4975",
+      "thumbnail_url_sha256": "9c223c3d83531b5090a6d90ac51a0d1efc87535b389b4ff7183351f0ee0eb12a",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -25749,7 +26004,7 @@
       "caption": "Среда тихонько наступила, И снова утро началось. Бег, солнышко, водица, сила... И счастье в сердце разлилось. Природа щедро заряжает, Даря улыбку и покой. Как день с любовью повстречаешь, Так он пройдёт сам за собой. И Шаг за шагом, без надрыва, Я просто в радости живу. Ведь день по-своему красивый, Я за него благодарю. 🙏☀️",
       "date": "2026-07-01T07:26:32+00:00",
       "url": "https://t.me/masik2977/269",
-      "thumbnail": "https://cdn4.telesco.pe/file/DPpFcYixas_qAZVHUdxkalUSPFfxKB-fmmmCe69WR2MKqGvHkXytPaRY_NxYIbyXI6m7ni3tRNu_m6FzcjO_6KC8l6nTAeTZoi5qe0Z4bF79hbhye9a0PBn8PAW1vYLN7ovdeTRphi2COzD29JkvoRAxBH4weV9Bc2J0lF12YnCd8UTv1oaLdjZ8oi_WpanKtlgUENKeCX8dDLJPNrfHet1PdGXypLfUuRDS9P4Lsixr-CJlBGF4fhNC48aChbDomp-lPw-s01y91g0E8o-Hv8lQ8AVelENCPsg4KFwKz8AXWDNOx_DkKZ3wHDllKkZZHq1Ry9drNgDU8XpZ49Y3oQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/HW85z2xbryP-NJGHpI9TdaW75OopC864jjWnQItFsCsIg5k6D8APCsNyebAkoyXCy7DtEwXgELSEauaJvRPxobMVqRgF5e-RmRTBO7RUEDn--0QH5LNNbW0oYwcl8fh4iTdPRPsaG1XaBUVL21eGSzyTvF2Kc_aeAiFGW-yuZc5tYXV4a4vVy3aeu7eNV0ZyLn37Br3OqpKXj_TAsASRv6-jFYN7dmxbAvB_BJv3r8egyseKGYCY529_hRR0VMTUwDdQUvjFo69A9RxNxUiTBemGWHthtiYrm0LCkDqVGzBYQl1eswvoLSOMIPBuzCEd_ANCGH6d-ELs-decTXSRvQ",
       "categories": [
         "swim"
       ],
@@ -25766,7 +26021,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:269",
-      "thumbnail_url_sha256": "65ac76be0492aa83c3eafd8a6994ee19ba54192aa2617ddeeddfe447dc2e858f",
+      "thumbnail_url_sha256": "414631590a046fb212d4f4179ea7c10a3d0692345943f39abeb290a30b9adc44",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -25817,7 +26072,7 @@
       "caption": "Целый месяц не жарил свои теперь любимые морковные котлеты,исправил этот недочет👌",
       "date": "2026-06-30T17:07:53+00:00",
       "url": "https://t.me/masik2977/266",
-      "thumbnail": "https://cdn4.telesco.pe/file/QFe8WiSZAwCcqmn_PWb2P6ruUGui9U3KsoBtleKCM2Bv8IfRa-HkHHJ1b3PR3JUXGjNSyKcDquKu-SB6ibPa6y5O4ohfMqlkTYIlqKRBRUQgAcXyRbcUudSAcYpnnKX1HaG5vM6mm18xl8EEt2tggnbCBG8A8f35XxExpfvsE54gilihvYGif1EdPon6EBDIZY7JFu_YmW2uw0xwJmQpYayNbakM3spfBlW00NOSZW-FnYsevPW4h3P2PdMMLeAaV96ASeJZEYIn_tJMSag9xgo9nqui1modxXUDk9tK5Xe3btM9Wp5fjz6D85D9PD1uWAFvPPDw1iHuWHQnDdLtKg",
+      "thumbnail": "https://cdn4.telesco.pe/file/dSJzzti1rMRKa2L-c-ckmzymi5LDcrkmhYxDEBrBP6_pmaTynTmrM1HNMgBO_Zr3hQU-_UCjPjqdHmoI-bk-ih1N-srSrI6cII5A8sTtYZzPE5-1NeAYbuwVe4seMVabLqWw0oJO7j9SVQpzCaK8ocz6rJFwfM8nOmevtzErhOtcJG3d3CNR6pbfQORpv5woObxERMlyVTz6XoYZhjGxhj6ddK2D4i9bnQ6fgxxDaCulef8zgvYUe85H50lWJQP9uJxfMv5e4dnkt33jgFaYsVMVR23g_5Cunz20tuzVRBcp3E99PquigDqhES29iPNPCB3zVUH0XJxV_vKqBwN9tA",
       "categories": [
         "food"
       ],
@@ -25834,7 +26089,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:266",
-      "thumbnail_url_sha256": "3fb0bd820c4b6c33c672971c2cadd6019f71b2216c06976d6cbd45bea9a157c3",
+      "thumbnail_url_sha256": "bf5403e6d9847032e4f8733e9bd3ebd655fd61a08a42c81a0259d94b0611e9cf",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26051,7 +26306,7 @@
       "caption": "",
       "date": "2026-06-29T15:56:27+00:00",
       "url": "https://t.me/masik2977/259",
-      "thumbnail": "https://cdn4.telesco.pe/file/qILH3QMwPcSXn3isddl90se0oZ085wf_ZG6hpJSbQdCoHxJk913A77_3BtSs4JeL9wXZc6lK5u2tBF4PkP_VgO81VJEHEfTy57KnnxDx3MZi54bX9-55v4DbF2zEvTjqAvBsueEd6r0_0BVnO2zIq9bL9udgqh_gnCTuMkvAgZIRVhG3In0yqMmAAJMDrcW928EFO4ZT8Gj4X3fLJwN4J0YI8F9pDtsbl_XUMKULHWVL8jzehTrHm2wPsFHtNOoMikCXYpicKHAZ9h2T78C3VrEYcxo-N_agj3S1HDrzdtp0F1rmzhIc7JMNYyu9sEBcph88LTCRSlQFyHchWsPajA",
+      "thumbnail": "https://cdn4.telesco.pe/file/EqG2TS3eMDl1rmwpfzVWDgxqF-WZd8LfPNjsDyzikniUSblIat66VbUjrdOv6VaHigoqvf0JTUNQgyIgXKBxKuHUeuCRg5rdKZ9TCPMnvkfwG1xxzjcTwgofEXWlLhkvO6S9nkpLt6QOkDraJ8rRmk__xdphnqTuHZIdr4ZsHDfHObOSWiIKGMpXDX9GBNagDcLz4xXj_hO_imNLJTp-Q4Vx6X-YNMsKJqwggq1x-SgLPbM3mckSrmxyVKw_vT8I2_yDDUr6kqaD71FEnw7wA_pQogj-qHkpIfq2YHdgINYZhBnJz9lX7lQhayN3ilE6Du59Z2P4CApuoFk6a_6K3Q",
       "categories": [
         "food"
       ],
@@ -26068,7 +26323,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:259",
-      "thumbnail_url_sha256": "1ab41d07b1e3dd9d084d67db375ae996b08b2241cd4a52035e8088311ee30dca",
+      "thumbnail_url_sha256": "618159db641b96cd03600970ee3ff609ef0bc8bc3b87b9e6255d61ae285e3b26",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
