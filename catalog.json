@@ -1,6 +1,249 @@
 {
   "videos": [
     {
+      "id": 698,
+      "message_id": 698,
+      "uid": "telegram:-1003789866860:698",
+      "channel_id": -1003789866860,
+      "title": "Мороз рисует сказочный лес, Пар над водой — вот купель чудес!",
+      "caption": "Мороз рисует сказочный лес, Пар над водой — вот купель чудес!",
+      "date": "2026-11-29T06:31:08+00:00",
+      "url": "https://t.me/masik2977/698",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/698-opening-af00e7f0cb20deb1.jpg?v=af00e7f0cb20deb1",
+      "categories": [
+        "swim"
+      ],
+      "status": "published",
+      "source": "public_channel",
+      "source_identity": {
+        "uid": "telegram:-1003789866860:698",
+        "root_post": "masik2977/698",
+        "date_url": "https://t.me/masik2977/698",
+        "media_urls": [
+          "https://t.me/masik2977/698"
+        ],
+        "caption_sha256": "e3c67a398c665ac43f109300d63d4ddf6aa6d672557213f69359dff74dd56421",
+        "verified": true
+      },
+      "thumbnail_owner_uid": "telegram:-1003789866860:698",
+      "thumbnail_url_sha256": "c72699a1c71683da2acb58f51b11651021f1fefa2a71776561b96c02f320d181",
+      "integrity_issues": [],
+      "classification": {
+        "version": "identity-multilabel-v4",
+        "engine": "speech-frames-description-v5",
+        "decision_version": "topic-evidence-v6",
+        "method": "local_whisper_clip_frames_and_description",
+        "reason": "multimodal_evidence",
+        "primary": "swim",
+        "suggested_categories": [
+          "swim"
+        ],
+        "confidence": 0.75,
+        "confidence_kind": "uncalibrated_evidence_score",
+        "speech_topics": [],
+        "visual_actions": [
+          "swimming"
+        ],
+        "topic_scores": {
+          "food": 0.0,
+          "train": 0.0,
+          "run": 0.0,
+          "swim": 0.75,
+          "philosophy": 0.0,
+          "path": 0.0,
+          "talk": 0.0
+        },
+        "topic_sources": {
+          "food": [],
+          "train": [],
+          "run": [],
+          "swim": [
+            "frames:swimming"
+          ],
+          "philosophy": [],
+          "path": [],
+          "talk": []
+        },
+        "speech_evidence": {
+          "food": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "еду"
+            ],
+            "segment_support": 1
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          }
+        },
+        "description_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          }
+        },
+        "action_evidence": {
+          "running": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0373,
+            "established": false
+          },
+          "gym_exercise": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0959,
+            "established": false
+          },
+          "swimming": {
+            "supported_positions": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "fraction": 0.5714285714285714,
+            "mean_score": 0.4643,
+            "established": true
+          },
+          "juice_preparation": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0179,
+            "established": false
+          },
+          "pouring_drinking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0443,
+            "established": false
+          },
+          "eating_cooking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0546,
+            "established": false
+          },
+          "talking": {
+            "supported_positions": [
+              1
+            ],
+            "fraction": 0.14285714285714285,
+            "mean_score": 0.1448,
+            "established": false
+          },
+          "other": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1409,
+            "established": false
+          }
+        },
+        "review_reasons": [],
+        "text_sha256": "6053d877d27445f4579ad1feb0538662d86df63038d402d214593d3b15db50f0"
+      },
+      "thumbnail_origin": {
+        "kind": "opening_video_frame",
+        "video_sha256": "342bb531409df9f89822a52393c82b06a7a35929766cebddab7736f429bf683c",
+        "time": 0,
+        "width": 540,
+        "height": 960
+      }
+    },
+    {
       "id": 695,
       "message_id": 695,
       "uid": "telegram:-1003789866860:695",
@@ -26592,7 +26835,7 @@
       "caption": "Второй день в горах, и такой вот расклад: 84 часа без еды, а энергии клад! Шестьдесят без воды, а внутри водопад, Будто горы мне выдали личный заряд. Природа шепнула: «Не суетись, человек, Ты не только желудок, В тебе силы запрятан ковчег!» Горный ветер подул, Смыл усталость и хлам, И душа улыбнулась Всем лесам и орлам. Комары удивились: «Где же прежний обед?» А я только смеюсь: «Извините, меня нет!» 😄 И в величии гор, Где простор без конца, Чувствую, как природа Будит силу Творца. Я шагаю вперёд, Наслаждаясь судьбой, Будто в новой прошивке, Обновлённый горой! 😄⛰️ Кайфую, дышу, Не спешу никуда, Горы, солнце и тишина... Вот такая еда! 🌞⛰️🌲✨",
       "date": "2026-06-18T07:23:56+00:00",
       "url": "https://t.me/masik2977/227",
-      "thumbnail": "https://cdn4.telesco.pe/file/kCt7y9wpckS3SJzlx2uqVampPr5JvMVdw5BA_Nxvr6oQ5UxYi7GISDJE8LBM9_mIw0x2VeiCdER_WmLmMs61bhuZSa4OLRUI63_M3v2WYqEekfjwkGUqLIOZy51z0uW19XnDtdweV7nGleTS8qVwec-4RPxPoqnEDOhM1qzqBQyAFx6iZl5J5q5pJ1dkkUkLrZIi3hVDhz3ahtBFHqpURW1FGDCzw2e9lBQRKocLOf8YlqLciHVrfvByT5yihDnIYkLu7n9U5UGFLa-meIlBzNCYDS7sTMtWAPA7V6KRUGH8Cn8PHtz_dMAHR5E0fprSW3ZvJqgRE3HnIRbUM_IsPQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/hP6iq9KlQLQy2G_zH5VZiOG_0I-WZOJU9Efr4YYe7zOYgmU6Jxx0LH3-ZxdxjfKOwz6eXPkJ5l8SucFGtzsu_VIvey79-HyqI50Bvpy3dOiR1TkMoNY__vSFYVGfS-LbowzVSK9yJkNhjuesZK5GS8Ljc0bV-C0FcxEyPucBVKizPvePfeyTBbXowewdbmMiHci4_ZtlHwtrWuKWCpvTigOYDrhoOdNp-b0YP07VBXPCKXFbjtU9wolmsVI4MTI7juJobDCQ2Bt8hEQclGovm81UyBc7x4iJSat2IwkD39outrvducc1E7tc4dxt29xnbN0KHsgOmQsXXMhwJmWfnQ",
       "categories": [
         "food"
       ],
@@ -26609,7 +26852,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:227",
-      "thumbnail_url_sha256": "d9ded24c93fb0024ce6e0051e43a233e9d8fa3b1f0eefb1acd4f0ecd941f9053",
+      "thumbnail_url_sha256": "07a3003896fbeb78f6e88a96a7492c3c50c77b3bc20e62b8e1bae43c933d5c7e",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26660,7 +26903,7 @@
       "caption": "🇷🇺☀️ С Днём России, Вас, друзья! ☀️🇷🇺 Пусть прекрасным будет день не зря. Заниматься собой нужно всегда: Бегать, плавать, несмотря на года. Потеть, кайфовать, полной грудью дышать, Улыбки дарить, а не хмуро молчать. Не на диване часами лежать, А навстречу мечтам и здоровью шагать. Пусть энергия бьёт, словно горный родник, Чтобы каждый к движению сердцем привык. Счастье любит движение, радость и свет, И прекраснее этого, кажется, нет! Так что бодрости всем, вдохновения с утра, С Днём России, друзья! Всем добра и тепла! 🇷🇺☀️😊",
       "date": "2026-06-12T08:09:12+00:00",
       "url": "https://t.me/masik2977/220",
-      "thumbnail": "https://cdn4.telesco.pe/file/Z7kfXnCx4e0weT_9aJq99sv_9MQ5a3-IMQSg2N9BpKB4x7af3e6npN5AkQJHf377BW2yau0-P09r95unqj_UptIBUWNElBHjuFrtwXftNZMdKsQ4mymh8vxMyV0y3ErDbZ3FgEReG10cJJ9OeEGVsfyPBHqRs2NVHwS5eY70nsSq-ZITD2rt_Q6-oy-nccxFLlkMLLD27oaSPNE2xKqyVX_-JdS_hhN1LaA_z89KRbUiCNa2NM9xQy8chV0OOzGk2bhZ5assDed0rTF-NLbWRx449UG1zaEQTK2VvYcn-knOWJ4OfZ8vaporeX76NqeykbouSe4oLIrijhMiEjFiZQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/QAZrNWKU5Feyo11-nJvMDavAt_hOFwhqQQXVx8kV22DxkvQ_xIlvB-FYAfPiDUF8lBCMwWKOYS1hfMWmvDsrDZw6xBuNRtObCz6jNuhIfR9RIjlW0_JSKcDRf4BTFdJ2DJVzWDdaACRCbVlgIFTPadWfz4ITRMiuEtkQeyvWJHGR6Gj38aEvKC6ZigsCnKX0dqlthkWpG02x-Iut0E7Ey4GuLGjptsZK2rIRBnlWYQyS7yLBymWQZZ7rt90_wjAuJIJiUQzxIhlSx8gx02JxN4D_VgqNu39MLqchtQGHBUIDAoiNvvEPAounTFS-YFKcmYCmQ5JhEOgpMcQftJtXbw",
       "categories": [
         "run"
       ],
@@ -26677,7 +26920,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:220",
-      "thumbnail_url_sha256": "f042ef48e4cbaf77bcc6d86bde53dc3110add8092a3ed2d10f0377979eb5cee1",
+      "thumbnail_url_sha256": "f9f9c6598ef0059f37292f4fd39a91a69fba91ec06fb66cfb56efdb117b4b651",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26728,7 +26971,7 @@
       "caption": "Ох и плечи сегодня забил 👌 и это только половина тренировки ,вторая еще жёстче была по пампу🤟",
       "date": "2026-06-11T13:43:45+00:00",
       "url": "https://t.me/masik2977/219",
-      "thumbnail": "https://cdn4.telesco.pe/file/qsndkzg_eRF6RO6CHqvsP3-Y_YuxJ-mJXEj6fHVdS0_UJjDaklmWaRGf2oC1MLLdexbn5v9DIFrpycMCBihBXt59iINh9iQ7Kprc9L8cAkaWaE9ynoj64Jt7kQGPveFkyEWe9C8QksfBZqZIMNONenVXyKNOBu-SBfYPVVFe-N393QMpAmOx0l7hgVFUdS5FCF-TP926A9MnzAZDKi2EUcNStN1Swe6fQNjFVEl3BmFFwAgFysDBtOq-3MS5oJ52ZMQzmGlEIq0DrgBwx0BV4KtyHdkQHGOLvPhBmUmEL6TRqtbUeOv9YVBNkq_EEAiirHYrwYJcoKcH8YkRpzol1Q",
+      "thumbnail": "https://cdn4.telesco.pe/file/nhf1VLOgjxgkLEr2EhzeeAlIOYSfwAqcIgy4fY-y6r6t2dgjckwh60V9r2jTsFX-WuPLOQRL5UF53fgGU_mHKUIbrEm1m5072vudkSc8AfNfVoqYuq2oGwOFlZpx8MWYuvYQ4uk5ocdfNbH_-K97IpUOwidLB6tr0vleCVBUKZ1-4YGEQNw9NEe6F7g85VB0wR0sSU6irqrys9GGsdwv4mXi7v-3A2BwfiaOBFzfetEV2Yy25DOYadmNwHWEn6_xnT8HWLxAGhaRtdYjRe-raumiIWBxRPQKGS1GYHjVEj6kV0kkWs0D93Q8bl3QvV0MlnMvl-MmWxhWj6_eCAbzNA",
       "categories": [
         "train"
       ],
@@ -26745,7 +26988,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:219",
-      "thumbnail_url_sha256": "0629141a80afc6177acc9a4d6973c67bdbcb9549675c46c78d4a33206dfa13ee",
+      "thumbnail_url_sha256": "5b48b41ea8bc222862895c679f94b2c5ae49d42ff771d0e13ef0b268bb356c09",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26796,7 +27039,7 @@
       "caption": "Сегодня день легкой тренировки груди ,жим тренирую по методике Кирила Сарычева,сегодня на скорость и с паузами",
       "date": "2026-06-10T12:16:13+00:00",
       "url": "https://t.me/masik2977/217",
-      "thumbnail": "https://cdn4.telesco.pe/file/chAONaKdkwF5Mo_aNk0pfyFkGSiA85Fkv9V5WMAP74pXTguA3KnjW-eA__B8KiOI3fVxAkUservqeOB0loUqdc5UWJDeYFZ-S71cISvz38xcYBPg_lv3wSCUgwOEuGZDPJbMszhnioK79x47qZbRrvXgQJWOQlUUXy4--xYpavw2DR7EoSOHJXobrs4lJ5rVJAnblEbPv3JLsRcw1OPedm3cjkHfZ8gA5_819meELLjTB1-6R6oOS2Zp6Cvzmc27piRhRn8PYOxd5Jg5fPK2T-2N63EdgOZ-SYeaiI_pS6e6E7ubnfb_Z09PnEAMcPTpY2K6uKSj4_-Lzk5Vrwe0tQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/Xvf28ISSPKXzykydP6x6pdMlxO3qSrvg2fpJ9enlK7eOSm2YXA-NHED9_jKA4NMLcIoAKwBZH91n9jYt47ZEhRTNuZA3WogwqccaikHn1Ri6i8XW8_m1uzipYw0DUTjsFl3M4Y9_cef9njRKbiseLJrvr5XC12lXW9UtcPeK5YFBgqBZA0CeGAms-LaepAm363yz7su4DdWvdVRxZiG8mlGCo3G-IktNLzNYeC-ZwD3FWyUa6LI3jBY8my6RAMrSuV30kPsWChJa-fGujzytHg-9oo9ziZZvxqXR2KCwG8RK3kQ9fGBMpvAUzFjR7FQCYcPtV17ALjt_RETs2TZwVQ",
       "categories": [
         "train"
       ],
@@ -26813,7 +27056,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:217",
-      "thumbnail_url_sha256": "fd05bf0c5e5d9640add23579bfa15dcd28a3e092025a7a9120b5a1f9b0dc83ed",
+      "thumbnail_url_sha256": "476e5c3ad4b6e776e9f29b0d2966f684a2fd14990dc042546d62d0754e4a8826",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26864,7 +27107,7 @@
       "caption": "Вторник с бега начался, как всегда, прям с утра, Солнце бодро подмигнуло: «Ну, дружище,нам пора!» Голос недолго был без меня — Соскучился, видно, вернулся звеня. Немного хрипит, но держится стойко, Характер показывает тонко и бойко. Пока гулял по своим он делам, Я улыбался лесам и полям. Теперь мы опять неразлучны вдвоём — То я его слушаю, то мы вместе поём. А настроение — просто чудесное нынче, Птицы выводят мотивы привычно. И день обещает добро без затей, Когда принимаешь его без идей.",
       "date": "2026-06-09T09:40:52+00:00",
       "url": "https://t.me/masik2977/214",
-      "thumbnail": "https://cdn4.telesco.pe/file/oBpEl7Oa02YzNxKoK9Sa5mlqz0RTPzxemf0kWZts2K2Y0clz7oc77q3RdBR54pMpSMd13zEVEdlVNxtzhH2Qdbms_FbgIv20NIGoZLszkYIwtWaoK3cE6clj45QbEzPVYfs2-q2uQkGi9TQo27Vch4xlm3gj4cLYEGz2J__h_6A_kyQ1xEc7399QgZIZXT1YzGTQ6AsFC4CX7mBqpb-OMyWqWI5ACJTRNf2UDE7fNOGCdE6or2InI2K6U_-zNWIRH5FUOpSmki7A9PQwIo4-684HF5SsQ-1pqlkZ61MeiGIrjhuNLO9FCtMw2cw7gCKzIzIbUWgesUBuj2Ugs2VCVg",
+      "thumbnail": "https://cdn4.telesco.pe/file/gRqudSvTvpVXY7bxMCC6VayXxYxlykVd0Wohqc_FmxjKm4jxRuObkdUeQ4JjykGC_cbAifk6oYDmtj0Px6qU96zzamgG11zla2ycC0Ue9gpwdU1DdL3rwLSgDWo75n6f9ccUCGECLNkuIHJ6a-RK5XVfDcdn-ltKm5ebJcbkElJ9MKT8DXSaWFTv9TryiwZVFmUToigGXsgOv9AvWwTzp_O73LQ5ZxvKM4iGQlj8KMSPePIFHzdzH0WbAmFGokvP8N3IXoVo0aPS42sPaOPgdAD01_EMFE54sE4z1eKqDYeacsf72ybwWTOBvVptlSPYYLyhF-94v8xfhTQ5mRTYdw",
       "categories": [
         "run"
       ],
@@ -26881,7 +27124,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:214",
-      "thumbnail_url_sha256": "524a5708f36c7d9db128944f2149e665cf927ed60814323f6423ce4d49167e78",
+      "thumbnail_url_sha256": "cf8ba3470a88f80a5eb54e0c92a0a237bf126b47374d4baf494369361b65b119",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -26932,7 +27175,7 @@
       "caption": "Понедельник с бега снова начался, ‎Жар прошёл, а голос где-то затерялся. ‎Видно, на курорт без спроса укатил, ‎Даже адрес не оставил — вот же начудил. ‎ ‎Я его зову, а в ответ лишь тишина, ‎Птицы распевают — не моя вина. ‎Голос где-то заблудился, но не страшно мне совсем, ‎Он характер проявляет — стал свободным, как спортсмен. ‎ ‎Видно, с кем живёт, где набирается манер: ‎Если я в движении — чем он хуже, например? ‎Любит бегать, любит Волю, не сидит на месте он, ‎Потому и убежал мой Непоседа баритон. ‎ ‎Побегает, нагуляется, надышится весной, ‎И однажды постучится: ‎— Ну что, хозяин, я домой! ‎ ‎А пока вернулась бодрость и заряд, ‎Снова в зале мышцы подвигов хотят. ‎Дух смеётся тихо: ‎— Что за ерунда? ‎Голос — дело наживное, ‎Это так всегда. ‎ ‎С благодарным сердцем новый день встречаю, ‎Жизнь во всех её моментах принимаю. ‎Пусть гуляет где-то — путь домой найдёт, ‎Главное, что сердце снова жизнь поёт.☀️🏃‍♂️💪",
       "date": "2026-06-08T09:32:05+00:00",
       "url": "https://t.me/masik2977/213",
-      "thumbnail": "https://cdn4.telesco.pe/file/KT2xPC6fUkoNkYc9aJ0pWbHHkTGedK-GXE6rfPhDQuXtKl7uL66620BK5PRSv0COVxE-GjH6QKNQOJbNfzrFkHrEGhMDs7da4Ft_6KtIn6RnpUE9QDd1dg3rQszS-5SY8srdwAe2_HNj5wagkrHKCKf15HVPRa0nxJwWCiymyHYm8Q12JPZ9ogcqn0NGDSnHLl-scq5kgQv2S8oTKA2SUeIYRxSW_vDk1LO4KwKFwLRts8HH6dWfxFeu4AbXvHSZZnYnBmr26A-unWEg1_KOaH_USHjNGht2vIYMtul8hwMF_Z07sLmDfBZBexZFloa9D-5rWeREkesLjpKic-YnoA",
+      "thumbnail": "https://cdn4.telesco.pe/file/EXoZVHP42sY0IWIkx1w85UTwzIQbxnyPMU9pCT5YPHiPkkSTtM-D8Sz_o0E9hNwY94u9QZd-J8zXNKO8ZOoze_i1Z-nVYHSDRZmt7kXAOW1nSOn1gvrS8hrDYqcGbXq9wwSq0o_nukjky4XgrNXa7fxmIuaaMVKjQgTP7lqpu4u4Ua0aEVxjJZez39qDVfxlKih5kjYW4PA4mTNfy0tfu1yHPZ4WobiJV4FtKaO9iKhh1ey-jE8OQN31cgt3VGx2mSv7d9A0rMT1tDyH4xrrqM40q83nmUcWzN3WvAT0gnUz8QwcRqlvWhGF-Ho7ekhhw4opE2WjUBL6_x3yLqaxWw",
       "categories": [
         "run"
       ],
@@ -26949,7 +27192,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:213",
-      "thumbnail_url_sha256": "bdbebcb31509afa461a484dcdc3baae04ccf426f5ac32352a2b528b3bb9cc638",
+      "thumbnail_url_sha256": "5c01bfc829e22e9e0f1ac909ec1bcbaad8c5aced9d73a71b1e2b95bbfe519a70",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -27000,7 +27243,7 @@
       "caption": "Пришло время Кушать🤟😜 Сезон клубники наступил, Про соки сразу я забыл. Душиста, сладка и вкусна — Зовёт попробовать она. Хочу её я есть скорей, Пока хватает тёплых дней. Жить, улыбаться от души, Вкушая щедрые дары Земли.",
       "date": "2026-06-06T03:19:29+00:00",
       "url": "https://t.me/masik2977/209",
-      "thumbnail": "https://cdn4.telesco.pe/file/cqFW271yNGTsJheei4p_3-k04ojtCKNNQPYUeD_y9kI2g9XO8OWz7hUNuBwTcR4xf5SibE4lkdsWdN02-PK--pVPfCgVr-F5nWKkKc0UcEH8eINo5XRHK8jxWuAb40-5DIvuv6e7tuIktOeWn3GTBQQmhOq4WQ4uqOjWSIZINfHQASD0P8OB2fDuPrECy5IRWOcVz4Wolwcw48Ko8M6RZHMxvJ8VyaY_ar9uHcaqFmWJ39VkEbi-9rIm8cJaAQE3NUlEQ7g7-ufSJpUl7Pd8ZkLoj1kk81RQonsb4cjz3iNrap1-ou4VKfvQDhwuuYU2ZhR2TLhOR_FWfs8_-PIOnQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/ApUsVN81nzkwb_6Je2_WtkEt6GDNyPtHi0cAu9i-oQiNgGt_rp8H_vxgcwP_l82lH7TKgsw3scUBItkfYeN80pbuWJmwrP6OjglemAF6C8yvcrEflEP8tJXfFp14KFpDeEIAS0KnBtWeku2fEoL8nEEFpxTM_q_ly1WDSrrbpZOrudDPoQs69uCvuJ5HxYF0zcKlS8P-0urnU6KOuXZQv7sQLi9jssX_glG8nyWqZMNe4B2s50-agE1E_jAdJIo5kDTgk9wz5j49wCtH7MsNb8o6U5Cn4kwDDVieWuTMbc6c2GhZQYCXSACLAfuB2qC_KBhSUsg7HsSLbbWcM_VLEw",
       "categories": [
         "food"
       ],
@@ -27017,7 +27260,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:209",
-      "thumbnail_url_sha256": "9529cd731adb841ce8d32d3265dcd8fcd74ffd1686877c4f1e87b390b61031d5",
+      "thumbnail_url_sha256": "d4076750004f1c8d5f18f9a386a0c8805bf5fe138cd2935c27821acf1429a087",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
