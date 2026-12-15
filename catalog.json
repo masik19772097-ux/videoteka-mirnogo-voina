@@ -1222,6 +1222,255 @@
       }
     },
     {
+      "id": 739,
+      "message_id": 739,
+      "uid": "telegram:-1003789866860:739",
+      "channel_id": -1003789866860,
+      "title": "Пусть жизнь испытывает сталь, Не гнусь под тяжестью печали. Сквозь боль и холод — только вдаль!",
+      "caption": "Пусть жизнь испытывает сталь, Не гнусь под тяжестью печали. Сквозь боль и холод — только вдаль!",
+      "date": "2026-12-09T22:32:34+00:00",
+      "url": "https://t.me/masik2977/739",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/739-opening-9ee0f7ca0fcaa9f0.jpg?v=9ee0f7ca0fcaa9f0",
+      "categories": [
+        "swim"
+      ],
+      "status": "published",
+      "source": "public_channel",
+      "source_identity": {
+        "uid": "telegram:-1003789866860:739",
+        "root_post": "masik2977/739",
+        "date_url": "https://t.me/masik2977/739",
+        "media_urls": [
+          "https://t.me/masik2977/739"
+        ],
+        "caption_sha256": "8569e37b38ae4f8a19241168b4420b1564630a42239885874dc82b9d33183aca",
+        "verified": true
+      },
+      "thumbnail_owner_uid": "telegram:-1003789866860:739",
+      "thumbnail_url_sha256": "f006f2cba943423dae6f249bafad5fdf0fe9e442395b6248324cd8e795a64141",
+      "integrity_issues": [],
+      "classification": {
+        "version": "identity-multilabel-v4",
+        "engine": "speech-frames-description-v5",
+        "decision_version": "topic-evidence-v6",
+        "method": "local_whisper_clip_frames_and_description",
+        "reason": "multimodal_evidence",
+        "primary": "swim",
+        "suggested_categories": [
+          "swim"
+        ],
+        "confidence": 0.7,
+        "confidence_kind": "uncalibrated_evidence_score",
+        "speech_topics": [],
+        "visual_actions": [
+          "swimming"
+        ],
+        "topic_scores": {
+          "food": 0.0,
+          "train": 0.0,
+          "run": 0.0,
+          "swim": 0.7000000000000001,
+          "philosophy": 0.0,
+          "path": 0.0,
+          "talk": 0.0
+        },
+        "topic_sources": {
+          "food": [],
+          "train": [],
+          "run": [],
+          "swim": [
+            "frames:swimming"
+          ],
+          "philosophy": [],
+          "path": [],
+          "talk": []
+        },
+        "speech_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "philosophy": {
+            "hits": 2,
+            "distinct": 2,
+            "sentences": 2,
+            "score": 0.54,
+            "terms": [
+              "жизнь",
+              "жить"
+            ],
+            "segment_support": 2
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          }
+        },
+        "description_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "philosophy": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "жизнь"
+            ]
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          }
+        },
+        "action_evidence": {
+          "running": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0542,
+            "established": false
+          },
+          "gym_exercise": {
+            "supported_positions": [
+              6
+            ],
+            "fraction": 0.14285714285714285,
+            "mean_score": 0.1688,
+            "established": false
+          },
+          "swimming": {
+            "supported_positions": [
+              2,
+              3,
+              4
+            ],
+            "fraction": 0.42857142857142855,
+            "mean_score": 0.3819,
+            "established": true
+          },
+          "juice_preparation": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0076,
+            "established": false
+          },
+          "pouring_drinking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0324,
+            "established": false
+          },
+          "eating_cooking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0368,
+            "established": false
+          },
+          "talking": {
+            "supported_positions": [
+              5
+            ],
+            "fraction": 0.14285714285714285,
+            "mean_score": 0.1022,
+            "established": false
+          },
+          "other": {
+            "supported_positions": [
+              0
+            ],
+            "fraction": 0.14285714285714285,
+            "mean_score": 0.2161,
+            "established": false
+          }
+        },
+        "review_reasons": [],
+        "text_sha256": "c060385e0e15b4e37bf55b2927d7cdd82857184aa56a4325f846202844f06f96"
+      },
+      "thumbnail_origin": {
+        "kind": "opening_video_frame",
+        "video_sha256": "b7b92236ed9646d583abcdc87a60626409cb806e3cdf7134b854e458949bbc1f",
+        "time": 0,
+        "width": 540,
+        "height": 960
+      }
+    },
+    {
       "id": 704,
       "message_id": 704,
       "uid": "telegram:-1003789866860:704",
@@ -2718,7 +2967,7 @@
       "caption": "Пока человек здоров, у него тысячи желаний, но стоит потерять здоровье — остаётся лишь одно. Здоровое тело — фундамент полноценной жизни, источник энергии, свободы и возможностей. Можно стремиться к богатству, успеху и признанию, но какой в этом смысл, если нет сил наслаждаться жизнью? Не жди, пока болезнь заставит тебя осознать ценность здоровья. Заботься о своём теле сегодня, ведь это не просто оболочка, а твой единственный дом на всю жизнь.🙏",
       "date": "2026-11-28T02:42:54+00:00",
       "url": "https://t.me/masik2977/690",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/690.jpg?v=e1cb070e1511acc2",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/690-opening-3d9729ce1e67c315.jpg?v=3d9729ce1e67c315",
       "categories": [
         "philosophy",
         "talk"
@@ -2736,7 +2985,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:690",
-      "thumbnail_url_sha256": "a1ab7c63428ef023465e12d705677343426ea573a025e0f68b14b47895ce4f31",
+      "thumbnail_url_sha256": "c0b706864b7a9cd1bd91699d3f81f9d7cc931114c56fe02c98636fbadcfcb489",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -2954,9 +3203,11 @@
         "text_sha256": "20c2b9e216d7ca61383bc7bf660b7f1586ec370d02bbabf3a874dd677392a4ff"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "ce96a16a17702fc734aaae75f8ca2585bb9ed497d551bbbc436275f0f80669f2",
-        "time": 20.081
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -2968,7 +3219,7 @@
       "caption": "Пятница, ноги — огонь! Красота, работа и стон. Но зато настроение — класс, Ноги радуют глаз!",
       "date": "2026-11-27T14:59:06+00:00",
       "url": "https://t.me/masik2977/688",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/688.jpg?v=9cb4d6f64e8dcdfb",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/688-opening-7a0c921f7eaaf0ca.jpg?v=7a0c921f7eaaf0ca",
       "categories": [
         "train"
       ],
@@ -2985,7 +3236,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:688",
-      "thumbnail_url_sha256": "c5a29c7ec3e42c49a02cd682c3b05bb4cb2e46321400c7e9545f5980b48b1ec1",
+      "thumbnail_url_sha256": "bad635355b24604de54f040b818b356ba326e2515d9ab5a11e569bce1ebec8be",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -3196,9 +3447,11 @@
         "text_sha256": "208614f458f1fae502e5f09a83280cc41d4a14a182cce7fd81abdf4b9dd63415"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "984665645912b0d9d79abbdc646e10a44d9a2a98f9536ef0d9c94fb97dba3951",
-        "time": 31.078
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -3210,7 +3463,7 @@
       "caption": "88 часов без еды и 64 без воды ,а сил полно👍",
       "date": "2026-11-26T11:09:54+00:00",
       "url": "https://t.me/masik2977/683",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/683.jpg?v=49834a0225143d2d",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/683-opening-6aeb60a2c727d899.jpg?v=6aeb60a2c727d899",
       "categories": [
         "food",
         "train"
@@ -3228,7 +3481,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:683",
-      "thumbnail_url_sha256": "236eb67350dc198c9316fb1620749420e9a80147e48b8bc6d28af5d751c57b51",
+      "thumbnail_url_sha256": "117bc51255194d33a9234062b326a34cedb61509c2a697e590c3f216c817553d",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -3452,9 +3705,11 @@
         "text_sha256": "ed706ec68e345073aae4943164b511119b4a2d0da22b4edc5ec7abee73af6deb"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "9bc2bb3a37bde9b06120cad4c6a8ff19c5607c9c51956b76263c58113541f6ea",
-        "time": 22.409
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -3466,7 +3721,7 @@
       "caption": "Ветер воет, Волга штормует, А в водичке-то не дует!",
       "date": "2026-11-26T07:39:20+00:00",
       "url": "https://t.me/masik2977/682",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/682.jpg?v=c390ee4b5f2ba191",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/682-opening-5737e8e8d8c159da.jpg?v=5737e8e8d8c159da",
       "categories": [
         "swim"
       ],
@@ -3483,7 +3738,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:682",
-      "thumbnail_url_sha256": "948859e216b19ca7802e91b3cc288b27bb5a3efaa3f2daf82d703a9775c41863",
+      "thumbnail_url_sha256": "49d495a25d9df45a5043fb3e3188f37e7760e5043b72e20755e5a4a2b64f4d33",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -3689,9 +3944,11 @@
         "text_sha256": "45b968338428706d01545cff0d943fc86d900858ac5a9995959071cf20297e3f"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "36c945efd4cc74cbdbdf50390bea35e9d5584e63cf2a2a57e8d5bf89046cf1fc",
-        "time": 29.149
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -3703,7 +3960,7 @@
       "caption": "Зима, ура! Пришла пора! Шапка на бровях, Сила духа — не в словах!👍",
       "date": "2026-11-26T04:57:55+00:00",
       "url": "https://t.me/masik2977/681",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/681.jpg?v=5f618dfa5e04be90",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/681-opening-0fd92706c07d583d.jpg?v=0fd92706c07d583d",
       "categories": [
         "talk"
       ],
@@ -3720,7 +3977,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:681",
-      "thumbnail_url_sha256": "f9d9718ed5284d6f387d14d1f82f1b2c8e74e78ff0d31280bfcb14c85acf4072",
+      "thumbnail_url_sha256": "22f3acb29982df7eb5a058f836bf8a5b083e8f02f552d00f2db890eb4f2de115",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -3924,9 +4181,11 @@
         "text_sha256": "108f11e4c8fd927c76b6eb3a05ece2b91dac71145be83c8275c23d0cf8b4c55a"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "01de0e93d4f86659872943accee4d43950da2540cd4fbf0389536ad567238078",
-        "time": 30.802
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -3938,7 +4197,7 @@
       "caption": "Среда, минус один, суровая водица — А нам с утра на берегу не спится!",
       "date": "2026-11-25T06:00:50+00:00",
       "url": "https://t.me/masik2977/678",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/678.jpg?v=e1c75b8c040f68be",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/678-opening-edc989d3a71dcc01.jpg?v=edc989d3a71dcc01",
       "categories": [
         "swim"
       ],
@@ -3955,7 +4214,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:678",
-      "thumbnail_url_sha256": "f73b4c3a051f09511238952a0d1b570aa1f02bb461d59e8706eaaf60da84152e",
+      "thumbnail_url_sha256": "88a0b1775d9930cdadbee0ee452d23bb546bc880793bd70ad56baa6e66d28b0b",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -4163,9 +4422,11 @@
         "text_sha256": "34af8c86339f09073b658d5eaf6e37271099209d78cec999a6838e76a3c06bcd"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "681e6a1e0bf6b8f9b53d86f4c2b358f0a0226bc5bf76c2e8547450b7b695709e",
-        "time": 39.799
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -4177,7 +4438,7 @@
       "caption": "Гантели в руках, огонь в груди — Сильнее себя вчерашнего стань и иди!",
       "date": "2026-11-24T12:44:53+00:00",
       "url": "https://t.me/masik2977/675",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/675.jpg?v=7dc394c733a4a2c5",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/675-opening-e89c60b85b9d3523.jpg?v=e89c60b85b9d3523",
       "categories": [
         "train"
       ],
@@ -4194,7 +4455,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:675",
-      "thumbnail_url_sha256": "a5d55afcd5124124ec24835177b0d83b7bb4ccac0e31bc57f6eb2f65a81f93ea",
+      "thumbnail_url_sha256": "3460c4d825a5719c4bd2523e296159b0a6ac39c58f6b92efaa557c18ed2fd3d2",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -4409,9 +4670,11 @@
         "text_sha256": "a316777b22ecde99b1b381c9e9b79137eec53a29d49a61080569c27660348621"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "cb7a6ba6b5f0b3167710664b576534942e019fea0b00101ba397b107f8053f68",
-        "time": 31.863
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -5413,7 +5676,7 @@
       "caption": "В выходной к воде иду, Радость в каждой капле нахожу. А вы чем день свой украшаете Как отдыхаете?",
       "date": "2026-11-22T08:56:38+00:00",
       "url": "https://t.me/masik2977/667",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/667.jpg?v=2809fb9b458947a9",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/667-opening-54bb5f53bef9d79f.jpg?v=54bb5f53bef9d79f",
       "categories": [
         "swim",
         "talk"
@@ -5431,7 +5694,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:667",
-      "thumbnail_url_sha256": "037ff100b8aa407214572ac420a595cf04909fd97ff7341844b4fce4026aabb9",
+      "thumbnail_url_sha256": "f3495202164059ae639e265f40374c7e87ffca5da91b35fb536c6918bd018411",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADRrcAAhF1EEg",
       "classification": {
@@ -5653,9 +5916,11 @@
         "text_sha256": "6963d83292e23b523f897cf43d05be8b39cbcdde886345e548e4bec24e2181e6"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "09c400ec108009958f1d0255c5be703e3ee4f2376d9e97ab9998a50d4a1b404b",
-        "time": 26.312
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -5667,7 +5932,7 @@
       "caption": "Туман окутал берега, Купель зовёт — и жизнь легка. Вода бодрит, душа поёт, И новый день меня зовёт!",
       "date": "2026-11-22T06:26:35+00:00",
       "url": "https://t.me/masik2977/666",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/666.jpg?v=369f6010a833d0c5",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/666-opening-9756651df388e0ae.jpg?v=9756651df388e0ae",
       "categories": [
         "swim"
       ],
@@ -5684,7 +5949,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:666",
-      "thumbnail_url_sha256": "346956abda89eb0e21c56d578691e9fc99704d75443ba0c5bc81f3c457bdd0cb",
+      "thumbnail_url_sha256": "5a987271521f45ad77bea4a5d30166534d014bccedb9aff43ead2c5008946457",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADx60AAjFiEEg",
       "classification": {
@@ -5893,9 +6158,11 @@
         "text_sha256": "e263e62b1c7c09b09030da95592e206f3c1c5636815df271706806764dd25668"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "f1b9314795e9f2df7c75a9c44a76cf5d6c43e7f7927f8090692ed974c6a3c44b",
-        "time": 27.845
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -5907,7 +6174,7 @@
       "caption": "Хмурое небо, водичка-сестрица, И счастье в душе, словно солнце, искрится!",
       "date": "2026-11-21T05:39:55+00:00",
       "url": "https://t.me/masik2977/663",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/663.jpg?v=8697fba575a337d4",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/663-opening-1a7e0fef36bde4c9.jpg?v=1a7e0fef36bde4c9",
       "categories": [
         "swim"
       ],
@@ -5924,7 +6191,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:663",
-      "thumbnail_url_sha256": "14b048434fbd28ad2eca0df966e0604f06bb9c2655d6ab7cf9901a39b2b70425",
+      "thumbnail_url_sha256": "bc083980476f36e7fa9876b0fcbf09f53c4ee79300410443fd0db3d04e5d6556",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADkqUAAqh_CUg",
       "classification": {
@@ -6137,9 +6404,11 @@
         "text_sha256": "c135bd01dc63a1c5cfb624373f8bab54b8dbef00790216d9368006ccceec6b86"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "d77065fd50e80eaae709b47d5cbb3423dc3be0e18e19bdd06f4f63ae96c0387e",
-        "time": 34.393
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -6151,7 +6420,7 @@
       "caption": "Желание — огонь, характер — сталь. Сквозь боль иду, устремляя взгляд вдаль!",
       "date": "2026-11-20T18:57:05+00:00",
       "url": "https://t.me/masik2977/661",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/661.jpg?v=6e5e50a4a786431d",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/661-opening-a7dd3a5c10ebdcf2.jpg?v=a7dd3a5c10ebdcf2",
       "categories": [
         "train"
       ],
@@ -6168,7 +6437,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:661",
-      "thumbnail_url_sha256": "4c7622353168dac5614196f12276360f317f2e7e1289098641d274d50f33a0a3",
+      "thumbnail_url_sha256": "dbb3abab11b68a1cf2b133d3f16d6c1272593e42327c426738a6888a24562990",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADvaIAAqh_CUg",
       "classification": {
@@ -6379,9 +6648,11 @@
         "text_sha256": "70310dcade338f43b4210a6f725109bdee9a89b885e23ba11265206098bdb792"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "8dd618cb72a113bb0faa575f4005ccad636a7dea1274899eb2c04f92ce87058e",
-        "time": 22.341
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -6393,7 +6664,7 @@
       "caption": "Пятница! Волна большая — Я ныряю, не скучаю! Настроенье — на весь день, Даже мёрзнуть нынче лень!",
       "date": "2026-11-20T04:52:32+00:00",
       "url": "https://t.me/masik2977/659",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/659.jpg?v=165568ec59b1a91c",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/659-opening-dc45ca63833aed66.jpg?v=dc45ca63833aed66",
       "categories": [
         "swim"
       ],
@@ -6410,7 +6681,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:659",
-      "thumbnail_url_sha256": "d271ebdbb56d68a8561629a5d4dcab854015a57d42926757ce1c930cc9f54340",
+      "thumbnail_url_sha256": "f9eadedd6b5df5a27cc088e464681592a6f5b388f2e6839c8a92a9cdd9c236b1",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgAD26oAAqh_AUg",
       "classification": {
@@ -6621,9 +6892,11 @@
         "text_sha256": "6d995a26dca36a2e5e21f18c655fc1ccb17863551c976c3d59aafc812be9db73"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "f68ba448d19f5ba04c7b043cb2ccdce8453af76148a46813000588dc9396a4ee",
-        "time": 38.885
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -6635,7 +6908,7 @@
       "caption": "Четверг хорош, водичка — класс! Счастье здесь и прямо сейчас!",
       "date": "2026-11-19T05:11:58+00:00",
       "url": "https://t.me/masik2977/655",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/655.jpg?v=4a83dce309886fb2",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/655-opening-e0d8fccbc43713dc.jpg?v=e0d8fccbc43713dc",
       "categories": [
         "talk"
       ],
@@ -6652,7 +6925,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:655",
-      "thumbnail_url_sha256": "af50eaf5e79d69844634a2cee47456f7438c3811f2529365fb1ce5f4e264abe6",
+      "thumbnail_url_sha256": "c02472930e1c7f27d85c4d7aaea7129978009225fe907522b34e9e34d0808387",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADgqMAAkhT8Es",
       "classification": {
@@ -6861,9 +7134,11 @@
         "text_sha256": "f9ae48f403f15458653a4002b8fbf57215a33956e5b45a4c80692c4edf519346"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "832efb56ec8b531bc53a10801d3eaf2e7e718ec4c229de9ab95fa8db5d5c36df",
-        "time": 40.738
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -6875,7 +7150,7 @@
       "caption": "Мясо или солнце — каждый выбирает. Я ловлю лучи, а штанга не скучает!",
       "date": "2026-11-18T16:44:39+00:00",
       "url": "https://t.me/masik2977/650",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/650.jpg?v=2211cfe95ff9e692",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/650-opening-a083cdcc12535f99.jpg?v=a083cdcc12535f99",
       "categories": [
         "train"
       ],
@@ -6892,7 +7167,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:650",
-      "thumbnail_url_sha256": "4f8733b989e802bfb692f313576ef0542cc2a97426a7fd581a1932978ef17e17",
+      "thumbnail_url_sha256": "d7893af60bffb5b17ff252a9a4cf88865b9f28029f6a1ce3b4249b3955b4096e",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADWK0AAgcy8Us",
       "classification": {
@@ -7110,9 +7385,11 @@
         "text_sha256": "9295e3b397d11057cb3e13701967b3beb19e9fe66df473f505b62a61bb38e499"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "4ae5bb7f23980dedcb51e03fe425fd7a7c1035893f611205c10f8751f952f7a3",
-        "time": 24.503
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -7124,7 +7401,7 @@
       "caption": "Кнут и тело — вечный спор, Разум держит свой дозор. Душа зовёт, а воля правит, И дух с пути свернуть не даст! Не тело духом управляет — А воля тело закаляет!",
       "date": "2026-11-18T12:32:40+00:00",
       "url": "https://t.me/masik2977/648",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/648.jpg?v=b55aa29ade03c301",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/648-opening-b05f150682c5f86a.jpg?v=b05f150682c5f86a",
       "categories": [
         "run"
       ],
@@ -7141,7 +7418,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:648",
-      "thumbnail_url_sha256": "e7d0c19c5a830bf7849e66cb46521108c13c214f348346598053378622a8f7e0",
+      "thumbnail_url_sha256": "57637f69c0e3b91e3770e3c3d52fd4c8fda8daa4c048b7150beb20bafdd35ff0",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADaacAAoRD8Es",
       "classification": {
@@ -7347,9 +7624,11 @@
         "text_sha256": "f6ba4d0202859807d47a25e169c25a03d535f36d725a510789488937ef3d982d"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "bf97c7c74db18974cb6334c06225aaf0ac7044ccddf58a8398603951b2f2adae",
-        "time": 34.009
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -7361,7 +7640,7 @@
       "caption": "Шапка на месте, мороз за бортом. А соски кричат: «Ты вообще о чём?!» Собрал смешную нарезку с сегодняшнего бега, Вот так можно из контекста что угодно вырезать и преподнести😊 А бежал и говорил о радости состояния как обычно🙏",
       "date": "2026-11-17T16:28:27+00:00",
       "url": "https://t.me/masik2977/646",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/646.jpg?v=6ef3e2a86cd7512c",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/646-opening-441e3690c1aef6d3.jpg?v=441e3690c1aef6d3",
       "categories": [
         "run"
       ],
@@ -7378,7 +7657,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:646",
-      "thumbnail_url_sha256": "87a012ee1a4e634673dea6c6fba454ea38b0bc6f2de0917a3f0b90515ee0b17c",
+      "thumbnail_url_sha256": "d114e499a9ba8ae155517694bf7c000681e2243ccb0843de5673b14e54328d7f",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgAD1asAAoRD6Es",
       "classification": {
@@ -7583,9 +7862,11 @@
         "text_sha256": "5fd332bb282e9c3da9c0a1e4e7748e5306a12d55cbb077c66ff3b6d16fd436c6"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "caece8fe6210bc36b2bbcc8d774d2929ea340de5c979b71ee4302546605c09c0",
-        "time": 17.633
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -7597,7 +7878,7 @@
       "caption": "Санька, держись, не скучай! В Волгу ныряй — хохочи! Холод кусает? Кусай!",
       "date": "2026-11-16T08:50:10+00:00",
       "url": "https://t.me/masik2977/642",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/642.jpg?v=24591c2d5e631064",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/642-opening-9fc54052f93eb1e9.jpg?v=9fc54052f93eb1e9",
       "categories": [
         "swim"
       ],
@@ -7614,7 +7895,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:642",
-      "thumbnail_url_sha256": "54507d45bc383367225a24a2f11afbdaa676c0d009930e65e661fce56b1e2cfc",
+      "thumbnail_url_sha256": "25cf848aa0ad380cfbb4ef340034e826d7b568a7d48f9b7de634e2fb6f090922",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADLaUAAox92Es",
       "classification": {
@@ -7825,9 +8106,11 @@
         "text_sha256": "c0a1d6c346855da3e1759d1407fdc939d5b9e47c8bdfa0515ffbb2b035ced2dc"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "80696e55800cf2c4100c5d635bcc9e903e473a0ff388f4ecc0e9b8b8ad5f5700",
-        "time": 26.415
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -7839,7 +8122,7 @@
       "caption": "Невидимый болтун — бегу сквозь темноту, Не видно ни черта, зато болтать могу!",
       "date": "2026-11-16T05:09:17+00:00",
       "url": "https://t.me/masik2977/640",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/640.jpg?v=849379394009f37b",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/640-opening-f92fb68f236938c5.jpg?v=f92fb68f236938c5",
       "categories": [
         "run"
       ],
@@ -7856,7 +8139,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:640",
-      "thumbnail_url_sha256": "66ae1e43c1c269c17374c6090734b9b6d50eb34fe91feed0e6371e47f4d57d4a",
+      "thumbnail_url_sha256": "381ff8e6bd9cc39910a3b236fab9c96370094d7d6683b6c8353d4eefaccc72f3",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADXawAAnga0Us",
       "classification": {
@@ -8068,9 +8351,11 @@
         "text_sha256": "66ba0fc07ccd086a785b4129a22bc49828959ac4daed7251e5fe32367b0cde79"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "7194522cc974761c052f5718473621a78a97a8a0215da653d64b61f4e3dabc59",
-        "time": 26.714
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -8082,7 +8367,7 @@
       "caption": "В купели водица — аж сердце поёт! Это вам не душ — тут бодрость живёт!",
       "date": "2026-11-15T06:18:33+00:00",
       "url": "https://t.me/masik2977/638",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/638.jpg?v=8310f3093762d5bb",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/638-opening-927b4bd82593b47c.jpg?v=927b4bd82593b47c",
       "categories": [
         "talk",
         "swim"
@@ -8100,7 +8385,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:638",
-      "thumbnail_url_sha256": "9fa7d2994c22b2e3715f4ec065b18688b6a1957f2ed42de03d6f436ab5e704e2",
+      "thumbnail_url_sha256": "9f2c457fe9130252d137fa2a3085c2d3d8448d4fbb16531028535f8597a8dfbd",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADfq4AAhBgyUs",
       "classification": {
@@ -8317,9 +8602,11 @@
         "text_sha256": "35fcc8f4c6e15ae7e54074a345384f3342a8cff8aa0e8401c1ba3e04788a2395"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "90a628fe9cc8b1f3fb8fe146bed9f662457f34607e38f8cb66d63cc64c7f04ab",
-        "time": 40.281
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -8331,7 +8618,7 @@
       "caption": "Тяни,не ной — качай ты спину!Бодрость в теле — не остыну!Тяжело?Держи настрой:Сила духа за спиной!",
       "date": "2026-11-15T02:47:28+00:00",
       "url": "https://t.me/masik2977/637",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/637.jpg?v=bf6285c8ede27fc7",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/637-opening-765b13a6c52d855a.jpg?v=765b13a6c52d855a",
       "categories": [
         "train"
       ],
@@ -8348,7 +8635,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:637",
-      "thumbnail_url_sha256": "f0083670c7139275d60eb2979cb47c2402cb221c291e2912d62b713e02e203e9",
+      "thumbnail_url_sha256": "10ca417d57ca7c113a4037516d51ee721c941cdc3f59879b9dc7012857c353bc",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADnaQAAioEyEs",
       "classification": {
@@ -8565,9 +8852,11 @@
         "text_sha256": "44bd57f3152acd5a7558896ef133fd759aa5564792169cbc5da210d6f76620ff"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "a5e648328efa352c3d394813ddbb84dda4d599d0e6a11f631683ede990cba21b",
-        "time": 15.167
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -8579,7 +8868,7 @@
       "caption": "Осень дождиком играет, Листья кружатся над водой. Холод тело закаляет, А душе — тепло, покой!",
       "date": "2026-11-14T08:59:19+00:00",
       "url": "https://t.me/masik2977/636",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/636.jpg?v=2c60507a491ffd2f",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/636-opening-bfda93be9c871c13.jpg?v=bfda93be9c871c13",
       "categories": [
         "swim"
       ],
@@ -8596,7 +8885,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:636",
-      "thumbnail_url_sha256": "dfe2babf6398896380399b57005fa9a47747b61609c79f5402799d0934e2ee4a",
+      "thumbnail_url_sha256": "e85dca95a2eb4bded7e9b7577d8c56e33fc4421060d9720b0559583b8336854d",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgAD-60AAq38wEs",
       "classification": {
@@ -8807,9 +9096,11 @@
         "text_sha256": "e6835d4bd246bcb270f3bd71281a89339eb45b0f8d0212d1546f1ea91fcf8332"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "f5388eddb77d2b3d9b5390f88babfe7579f42fdbd14483cb07c302913db5ff0b",
-        "time": 22.218
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -8821,7 +9112,7 @@
       "caption": "Пятница, дождик — какая краса! Природе спасибо за чудеса! Радость заразна — лови и делись!",
       "date": "2026-11-13T05:26:05+00:00",
       "url": "https://t.me/masik2977/634",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/634.jpg?v=5b218d6bf913adfd",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/634-opening-9aae8983c17f8fe3.jpg?v=9aae8983c17f8fe3",
       "categories": [
         "swim"
       ],
@@ -8838,7 +9129,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:634",
-      "thumbnail_url_sha256": "2b70ba0cadfe136a833b8a6a425dcf60457b618c255eb02eb280a2b2f9835e82",
+      "thumbnail_url_sha256": "5ead562ee171a586e9912a179f4ec2ca825607185c5d8430872bd855c6a66556",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADsKsAAtrBuUs",
       "classification": {
@@ -9049,9 +9340,11 @@
         "text_sha256": "7bc603ba227d4eaea905ce2a14c01b1f904829083d442eeb5621b0fc94c3eb77"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "1cedc2f31d2d61850811557afd4630971549b9be4ae2740ede43ae1a153390ae",
-        "time": 36.733
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
@@ -9063,7 +9356,7 @@
       "caption": "Боброе утро! Дождик моросит, А Волга-матушка смешит и бодрит! 😂🦫",
       "date": "2026-11-12T05:37:45+00:00",
       "url": "https://t.me/masik2977/633",
-      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/633.jpg?v=e9635bb022a7262f",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/633-opening-7f49b98ccccf76ad.jpg?v=7f49b98ccccf76ad",
       "categories": [
         "talk"
       ],
@@ -9080,7 +9373,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:633",
-      "thumbnail_url_sha256": "0639267f0b9dbf6bb405f2c041f738678237f617ff205b7cf191a9fece37afb2",
+      "thumbnail_url_sha256": "01a8d1acfa5c57f971a18f4743b5467d343dbe16f577d33d8932b9bb20d1c7dd",
       "integrity_issues": [],
       "telegram_video_unique_id": "AgADYZcAAq9MsUs",
       "classification": {
@@ -9290,9 +9583,11 @@
         "text_sha256": "818850ae431a8767290247813e9c64e702fa98064a5bf41bf532ccbf6d59ce6b"
       },
       "thumbnail_origin": {
-        "kind": "own_video_frame",
+        "kind": "opening_video_frame",
         "video_sha256": "8c833521b9fc8d3979b084dc08816297327167ca1a18d913a25268dd609214bb",
-        "time": 41.326
+        "time": 0,
+        "width": 540,
+        "height": 960
       }
     },
     {
