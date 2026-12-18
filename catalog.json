@@ -1975,6 +1975,253 @@
       }
     },
     {
+      "id": 733,
+      "message_id": 733,
+      "uid": "telegram:-1003789866860:733",
+      "channel_id": -1003789866860,
+      "title": "Мороз трещит, а нас с Саньком не остановить! Бежим, кайфуем и продолжаем жизнь любить.",
+      "caption": "Мороз трещит, а нас с Саньком не остановить! Бежим, кайфуем и продолжаем жизнь любить.",
+      "date": "2026-12-08T10:20:33+00:00",
+      "url": "https://t.me/masik2977/733",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/733-opening-8f090118a2a4b956.jpg?v=8f090118a2a4b956",
+      "categories": [
+        "talk"
+      ],
+      "status": "published",
+      "source": "public_channel",
+      "source_identity": {
+        "uid": "telegram:-1003789866860:733",
+        "root_post": "masik2977/733",
+        "date_url": "https://t.me/masik2977/733",
+        "media_urls": [
+          "https://t.me/masik2977/733"
+        ],
+        "caption_sha256": "ddf5594ccc3e8888b9af5ee047be5e5b353f2504dc42a87f56ec36c4f4d39ba8",
+        "verified": true
+      },
+      "thumbnail_owner_uid": "telegram:-1003789866860:733",
+      "thumbnail_url_sha256": "14c9d5c6e3f42c56f74ef5d14668a1ef22c507ed1c9f064a17d1817fe1eded2f",
+      "integrity_issues": [],
+      "classification": {
+        "version": "identity-multilabel-v4",
+        "engine": "speech-frames-description-v5",
+        "decision_version": "topic-evidence-v6",
+        "method": "local_whisper_clip_frames_and_description",
+        "reason": "multimodal_evidence",
+        "primary": "talk",
+        "suggested_categories": [
+          "talk"
+        ],
+        "confidence": 0.66,
+        "confidence_kind": "uncalibrated_evidence_score",
+        "speech_topics": [],
+        "visual_actions": [
+          "talking"
+        ],
+        "topic_scores": {
+          "food": 0.0,
+          "train": 0.0,
+          "run": 0.0,
+          "swim": 0.0,
+          "philosophy": 0.0,
+          "path": 0.0,
+          "talk": 0.66
+        },
+        "topic_sources": {
+          "food": [],
+          "train": [],
+          "run": [],
+          "swim": [],
+          "philosophy": [],
+          "path": [],
+          "talk": [
+            "narration",
+            "frames:talking"
+          ]
+        },
+        "speech_evidence": {
+          "food": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "сок"
+            ],
+            "segment_support": 1
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          }
+        },
+        "description_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "run": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "бежим"
+            ]
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "philosophy": {
+            "hits": 1,
+            "distinct": 1,
+            "sentences": 1,
+            "score": 0.27,
+            "terms": [
+              "жизнь"
+            ]
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          }
+        },
+        "action_evidence": {
+          "running": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1022,
+            "established": false
+          },
+          "gym_exercise": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1139,
+            "established": false
+          },
+          "swimming": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1137,
+            "established": false
+          },
+          "juice_preparation": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0203,
+            "established": false
+          },
+          "pouring_drinking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.148,
+            "established": false
+          },
+          "eating_cooking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.1163,
+            "established": false
+          },
+          "talking": {
+            "supported_positions": [
+              0,
+              2,
+              3,
+              4,
+              6
+            ],
+            "fraction": 0.7142857142857143,
+            "mean_score": 0.3223,
+            "established": true
+          },
+          "other": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0633,
+            "established": false
+          }
+        },
+        "review_reasons": [],
+        "text_sha256": "efb40c08f371a9bbd4f9c8050214d214e7cef1963fb2d2fd3af5461970be9690"
+      },
+      "thumbnail_origin": {
+        "kind": "opening_video_frame",
+        "video_sha256": "5e2d09572ae3e5cbb6e76d3a9a09a6b2816bc37d1eb36902abb845ad9d3c2555",
+        "time": 0,
+        "width": 540,
+        "height": 960
+      }
+    },
+    {
       "id": 704,
       "message_id": 704,
       "uid": "telegram:-1003789866860:704",
