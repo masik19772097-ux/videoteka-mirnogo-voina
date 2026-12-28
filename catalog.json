@@ -4431,6 +4431,258 @@
       }
     },
     {
+      "id": 715,
+      "message_id": 715,
+      "uid": "telegram:-1003789866860:715",
+      "channel_id": -1003789866860,
+      "title": "Гантели в руки — прочь печаль! Качаю мышцы, улыбку и сталь!",
+      "caption": "Гантели в руки — прочь печаль! Качаю мышцы, улыбку и сталь!",
+      "date": "2026-12-03T12:10:31+00:00",
+      "url": "https://t.me/masik2977/715",
+      "thumbnail": "https://masik19772097-ux.github.io/videoteka-mirnogo-voina/thumbnails/715-opening-87b90422b3fd89b2.jpg?v=87b90422b3fd89b2",
+      "categories": [
+        "train"
+      ],
+      "status": "published",
+      "source": "public_channel",
+      "source_identity": {
+        "uid": "telegram:-1003789866860:715",
+        "root_post": "masik2977/715",
+        "date_url": "https://t.me/masik2977/715",
+        "media_urls": [
+          "https://t.me/masik2977/715"
+        ],
+        "caption_sha256": "6bbe2c77eb20f02af620ee169500d11f6cfc57402538311ba6df0e4fb1029f61",
+        "verified": true
+      },
+      "thumbnail_owner_uid": "telegram:-1003789866860:715",
+      "thumbnail_url_sha256": "242dec0d8373aca76ebea2f3022c44be296ff43eec59e113acf047e4ed890028",
+      "integrity_issues": [],
+      "classification": {
+        "version": "identity-multilabel-v4",
+        "engine": "speech-frames-description-v5",
+        "decision_version": "topic-evidence-v6",
+        "method": "local_whisper_clip_frames_and_description",
+        "reason": "multimodal_evidence",
+        "primary": "train",
+        "suggested_categories": [
+          "train"
+        ],
+        "confidence": 0.8,
+        "confidence_kind": "uncalibrated_evidence_score",
+        "speech_topics": [],
+        "visual_actions": [
+          "gym_exercise"
+        ],
+        "topic_scores": {
+          "food": 0.0,
+          "train": 0.8,
+          "run": 0.0,
+          "swim": 0.0,
+          "philosophy": 0.0,
+          "path": 0.0,
+          "talk": 0.0
+        },
+        "topic_sources": {
+          "food": [],
+          "train": [
+            "description",
+            "frames:gym_exercise"
+          ],
+          "run": [],
+          "swim": [],
+          "philosophy": [],
+          "path": [],
+          "talk": []
+        },
+        "speech_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "train": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": [],
+            "segment_support": 0
+          }
+        },
+        "description_evidence": {
+          "food": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "train": {
+            "hits": 2,
+            "distinct": 2,
+            "sentences": 2,
+            "score": 0.54,
+            "terms": [
+              "гантели",
+              "качаю"
+            ]
+          },
+          "run": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "swim": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "philosophy": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "path": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          },
+          "talk": {
+            "hits": 0,
+            "distinct": 0,
+            "sentences": 0,
+            "score": 0.0,
+            "terms": []
+          }
+        },
+        "action_evidence": {
+          "running": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0233,
+            "established": false
+          },
+          "gym_exercise": {
+            "supported_positions": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "fraction": 0.7142857142857143,
+            "mean_score": 0.3006,
+            "established": true
+          },
+          "swimming": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0102,
+            "established": false
+          },
+          "juice_preparation": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0063,
+            "established": false
+          },
+          "pouring_drinking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0181,
+            "established": false
+          },
+          "eating_cooking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0198,
+            "established": false
+          },
+          "talking": {
+            "supported_positions": [],
+            "fraction": 0.0,
+            "mean_score": 0.0445,
+            "established": false
+          },
+          "other": {
+            "supported_positions": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "fraction": 1.0,
+            "mean_score": 0.577,
+            "established": true
+          }
+        },
+        "review_reasons": [],
+        "text_sha256": "7851812fe4a701b3fb6370732b21442c70eceb1cc09bcfbdffc99a4e56aa6de5"
+      },
+      "thumbnail_origin": {
+        "kind": "opening_video_frame",
+        "video_sha256": "b8082f36876bd317a3467feb871daf3ea79f0e9ff280df47d75118e28718b3a2",
+        "time": 0,
+        "width": 540,
+        "height": 960
+      }
+    },
+    {
       "id": 704,
       "message_id": 704,
       "uid": "telegram:-1003789866860:704",
@@ -21034,7 +21286,7 @@
       "caption": "Пришло время поговорить😊и рассказать есть много о чем👍",
       "date": "2026-10-22T18:45:07+00:00",
       "url": "https://t.me/masik2977/566",
-      "thumbnail": "https://cdn4.telesco.pe/file/SuYPSL_ZjBCaiFy-u7jS27ujReJ0W_tAUYytzwlPPVnHIVK3-1vkt2ILL1Srg6SX6A4Day4yxUvIN4Walptr0mjeGFd731ZgPUYsGIc-r071o4drEAPpxYmfs8Gtn9bH5DBw35mWF3LjHW1nXBUEj6IiIFxvLBKyz1f9HUIiB8kO2kAeDW6JLVGJe9gxhjxtK013qb0GhRd4Z21x8XCAFlwLaeaVWQb-rKx5WrQVzrVNqTdsLDm-rkih8oT_youziTYh6IHjBe3iw20jEkuPxR-NWkLbR_JPWReKZL_JCakgg4_C1Q5h3lEIxkLQKTU34PyUYNPLLQ_r9UsAvsbnpg",
+      "thumbnail": "https://cdn4.telesco.pe/file/eZ3wcqTdCrZfCl5HREjecpFqdaUzwLDz8bQVe-OevU7rV95rZ9rvIkesz0FXHvnuo3NYRwL-nY0yB2jNz8om2g1NaXg7OBWRfklm-zsujK2vbWGtjxiV-jydO1N6fTk5vJXXgz4RCUkhzu8AcBH5G45EgrDbTn7qRv0Y2s3sIfhnLuKCAHijWPHZbjrxHMIZzflA-GMD0C8gh_MNIrW6cY_mxSYu0t96uZ0n7g2nE9IaMFlViPbo7L2HXxX9aZX8tNDkGGz3k6daFDe5pYgAqK18zzIPMqb-3CiB11R8p_MaEgdq-qx4Uu1orwr-pw6_nuv4STcMcZo1DBrPG6OrEQ",
       "categories": [
         "talk"
       ],
@@ -21051,7 +21303,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:566",
-      "thumbnail_url_sha256": "a5ca7b4c84aaea08425567e47fa5bca6f4c25fa45404413171c847c22549aa9f",
+      "thumbnail_url_sha256": "40d60f30d77496ff634c4a0a623e91977fbe2e80b72235ca7657e4140398862e",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21102,7 +21354,7 @@
       "caption": "На улице мороз по коже, А в Волге нам теплее всё же! 🌊😁",
       "date": "2026-10-21T15:42:48+00:00",
       "url": "https://t.me/masik2977/564",
-      "thumbnail": "https://cdn4.telesco.pe/file/nUMM1XJ8_5OlkFzXUHV24qPIXTSG1q-i4oOmPbcti5Z9Bxb5lgs0SBRHZmyHtmGsE0mNVRg7i4tGAFmf11k8IuiW6m9yKc7V5YEm8uAjA7q5aSMfCCMnZu73V7BKVhpLsNhwHCRF6GX-WiGcJniKMGyvEFT0LgzUozjK-0fajqkzw1UfrRtzjDPFBcgsHQ-xYhSxKOA8Mhe3iLD4fbQXbRDdn6aUIzuyWejEjyy3rhMrYa54z0Qs_W4z1x9KeEkmF9aZFsg1mbfA0YwmQkFGb5_S74iXQIosamnrsZFFCxYmTQExCAmk4OvHQM_ZWHAm3Zyeat4RXwdd_LPag2v5fw",
+      "thumbnail": "https://cdn4.telesco.pe/file/l-hIxdKV2FOhQ3hSLICyhJOHG_4qCq5AL_rE7UR4YNyySMpGaZDE0CDyRhX59567ikv3z1ABraqAak6pgGfDen_WSZipiq0bOH3XxHC39Q7rgNhCXO_xy0M2WrEFq7hE_lDiKdJkyheyZtC2xJIpFBi_ZDlmwoVk0JyEV1X4LrKstX8LKBHAd2dVm5dJTgxYN1r10T8oBInxHVOdr9Sa6GNNTYx1piRWeJMtGAYY7r6MrUv8wbpUFPxTmeZUx8or2XwW7QSHhJbgwJHZUshpxNM6EuOVl-l5y0TJpin7ZpE1E4iFV2YRGRq_Jrm2uwDRb__cbG9X3N93P2SjgXAT0Q",
       "categories": [
         "swim"
       ],
@@ -21119,7 +21371,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:564",
-      "thumbnail_url_sha256": "7ef640892ee9c0b0c5589e0a307c7eeaefdaee5f71babd4d7b405863e78f3779",
+      "thumbnail_url_sha256": "b4c5795231a6d2d509ef07582b3cb07ebb264e9fbf580c9034a3dfab0b204a67",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21170,7 +21422,7 @@
       "caption": "В водицу окунаюсь — душой омолаживаюсь! 😄❤️",
       "date": "2026-10-20T07:26:31+00:00",
       "url": "https://t.me/masik2977/562",
-      "thumbnail": "https://cdn4.telesco.pe/file/aRP4t1O1snKk4uNGKa8cAqEgO8RMwjy0oQCAM9TV-M6esdIepPR0bboJci15l0uxGuXw0OxJW8R7etQPZI4rMeGjq70tExew7NlnGaYdwQiMmRPuUUIweRR4loO4mVBvmp-5QtOLpi_FVYFmM1HUO1MtLTncuR-NS3ObqgLWLbIc8HP6rtK6nXGkF1LRGDwwbOSrk1BEfqssatcsgWSKfa420gEy2gqK84DuoQzYduvZctgzKSencT32EJHhTxenBoiJ7Nl7whujQxraOiOxygTmlIsreD5Lx1kLs4BglMvWXKH831HblEyfwujdGVX6IixovMsfVajNM-vBCDxThA",
+      "thumbnail": "https://cdn4.telesco.pe/file/aj9GPl4oz6vkS-qo19oC_jJZktWmjTFOUvW-npHdyC788WmLftDYn1Jk2zQOap-K0JyxlS8D-JZ4G3CP4rD0qpGqEa4JAVEHwB4-mlQW4PVfl0InYyKb_VmpJ3lAuKlnUa_KOHkodzXW84P1b8wqCwbOQpSNR3YAzCxTsMhpiU28pQ424Du_N7CW-819FQXZ5mZu9JA-CCMrXW6cZyokqEauYE0YcmqfRIFmpk9Tf9-I83KU0LAxwFkzy9FbKJLgziVbzoHSo_tXkHKiQl6jlhhLjEBZczHHTZcNc_o-JUOYsJmhNExA6Q9IcDS6G6QMxEurY7UokjBDXtcDE1nnGQ",
       "categories": [
         "swim"
       ],
@@ -21187,7 +21439,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:562",
-      "thumbnail_url_sha256": "e1ae6d42c8610698926fa277791160db972e15157555eaaf36f09991e89e6043",
+      "thumbnail_url_sha256": "752e4c035ea53d6d9218f13d487bc907280444cbc9468dac4fa8ad476814d4a0",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21238,7 +21490,7 @@
       "caption": "Железный понедельник😝",
       "date": "2026-10-19T12:43:12+00:00",
       "url": "https://t.me/masik2977/560",
-      "thumbnail": "https://cdn4.telesco.pe/file/vZN7lVxoTydZh1qMuEGPz6IBRLjLhhOZfOzksYMFqFGkRCQR8ShqBy1wx7RS1du4T7xfWsC14W3Df-hTlG6JfnSrZIusKoIoE6drgx0zRtxTkRrz4uYjc1eacFLwBIi_kaAXq76s5-O--HiALkoh9_kZGaqY45dA0PKcToScrE6rM9MoqozsevoVGD0JQavft9YN4ALk31667xNPAXad-RJxI9tlDeIAfGkzPTnZqWP8c0dBuN48XaoB6uG-R3Tspmn_HBZWjHYB5DRjY30iUDuxdoI9yYknlhukxAjBoOA4Yp0Klls8guDaCyFIyW4Gwo3tIexpHbtz1XMgIQvQ1g",
+      "thumbnail": "https://cdn4.telesco.pe/file/gAslQoiz3nX9QGMQ3PlvwU_N2pLj6iNAdonAGpDjE4SWlXb7ZkXfbzkgAUNs2riYrUyfnpGxwxTVx4Vf-ZmGTYFOBWAAZ4yL5C0whZ9kxfoqj9J2QXIedji0IMgGSsr59zKta60y-ODgKShvbc8zcDo_KW1zSxwrjsQxtEuDIkH2vsP1h_r9RG3BeikKQxtsNFAy3BYOPdMpaXqhCtKkajcIHEHUKqSvWjOe1mIlNhcGYqpCKoGPrjLjrtgUtpFergFoBQllSCtGW3kSSNc-sI7BVO4jdyxyN-RiIWQPT3scu5agN3hgeKSlOt9KZlf4Lvo9f6-zk-Th-7vSiKEWIw",
       "categories": [
         "train"
       ],
@@ -21255,7 +21507,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:560",
-      "thumbnail_url_sha256": "bb77e597884e7b2f15f5cea430c6b5b22386905244712c94dc0c24fe2c5b75d8",
+      "thumbnail_url_sha256": "645c2a7ee267ef019d582e17a7440e00e38216a054e99b99d54b8a7919b05a1b",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21306,7 +21558,7 @@
       "caption": "Хорошее начало недели ,начинать с Холодной Водицы😊",
       "date": "2026-10-19T05:06:30+00:00",
       "url": "https://t.me/masik2977/559",
-      "thumbnail": "https://cdn4.telesco.pe/file/v_Jzzj0ImU05-ud-1iDyw6B-w6stGSJqJYnhaifz7AErpocToIvSXFb4M5rdY2KIGNcYyoRh8AruyEujETw3d307zIJER27AOTykSRJsOsE1CGTfaiBxaXA8hzZN4A4GH3SgJIlNaeY6WxKCM1C9DdcSiDV97GcanxAvoTlaVN2BpdJozYKB0xfAP-eq783ksjyrXImuOg9Iv98QxTRSvJnXBmEJfzv-ySV78yjR9DqApocETUaMSoN9bz2rslgi0zHTySzCneI4yQ82fBGIKTow9MUmSoU-v5ope8aX4ceIWqfT8IwiVhgS4F0s1olPen1VbY-TcdhKZA2tqBHPyA",
+      "thumbnail": "https://cdn4.telesco.pe/file/NAfb9lNaswk75ms26XLi9SOOny8WiKkYqKzzVmOLhs701aSoROktrHXc1fOIZUGmQcqbi1bBTxSrbgYP0UAs5hLjCD2HRtEdm22uLLhkBlS0xlLLrOVxPBaRdSB4ZNaKrJripGb5KlDJs6T5psNh7-JU247DZhtScIwt2oVjN47DZhSIc38-kBhJIpZiyJKifpDxbOYONrlX_VYj0UUL4j_pTEROuDdCsnCG_IOFpo3tZj_k77XCxLjaIvlSf0YicwczHSPX5VBVfJOOrDoUOMaEnZSesXEQQxCd_pKwVM4RMbpWG2hfJFFBkWY5pOgkt5ZolRJaWwURY1YEtgMG6Q",
       "categories": [
         "swim"
       ],
@@ -21323,7 +21575,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:559",
-      "thumbnail_url_sha256": "c541c359bb4c7c5b741a561f65114b021d4574cfe7a6293a32682e3e6795783d",
+      "thumbnail_url_sha256": "8a235c783ec1f6ef1284a85cfb03d6e09999c77755a8093667625af0458b6fd9",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21374,7 +21626,7 @@
       "caption": "С утра водица нас бодрит, И настроение шалит! 😁",
       "date": "2026-10-16T16:09:30+00:00",
       "url": "https://t.me/masik2977/555",
-      "thumbnail": "https://cdn4.telesco.pe/file/TaIj5TWZAvmKs9aU1o4ohcaF9EU93OKa9etfcOKy7SqI_ySKxMU8YixBctslo-4EZ9O76b2ZXJKzw3moUtXOnP1G8w69HtH_6ij76djjumYHHocbBY2XNc92K5XtrZt4obzVlMFUfvmnlvZ0_-KnnwPPVt_O-vnML1s5FnxX7xE8dDPOh14PAaP_oAeAL23ru14l2iw88ZfraNK69u7j4iiQD_y6Jq44gTDKH8fM7iDrqywCLqezpxYPs5f0VW0SiAD92z4337s5bkpgvXdJoz2cZv_UFo-iPuHXxbrOQoqH9vm59QOTkzYUiNoC3obcsyKOhbADKvFcXKHk6mZVHA",
+      "thumbnail": "https://cdn4.telesco.pe/file/HnRpjSiybHt9iTeBl1Mmvn40iG1zee8JQs9fwkZ7YZYcvFpD-pBURbbxEPsHfaijsCwLGF7fU6JUgScyHn13AZPItozEPa-I4hEe2c4ZCHJcRHCNpJC5uLAl9bUM5CaFbycC3IqZOAhovzUpCBMO2xj69wnwzNi9gb6zgUfyCF_zvfJ060flh7Yj8goBl50e7KEWtj0bf6fjX9Dp6mPjHoB_ufEX4bjNVYx6GExZHHyb1hq9et3xZvCmqL2DWeYJ1VTuMuvUuGbepIhKAUWUDE1TYg3qYnBC9_zGPBscaF4g3Rg5HZ-eet8D-aVWTKKbDPw6D7AiMfdUF5R62uEC5g",
       "categories": [
         "swim"
       ],
@@ -21391,7 +21643,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:555",
-      "thumbnail_url_sha256": "53205187e8403297c0b81bcbe5a6d0d00ee8860c4d9c2311430a8f383fe6821c",
+      "thumbnail_url_sha256": "b2d85947284cd5402d0775fe139f1e510276aa587f35cace5f7877ae1d19f00b",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21442,7 +21694,7 @@
       "caption": "Санек уже привыкает к воде ,на второй раз посидел и поплавал и сам удивился😜какая вода стала теплая",
       "date": "2026-10-15T10:45:19+00:00",
       "url": "https://t.me/masik2977/553",
-      "thumbnail": "https://cdn4.telesco.pe/file/v56Js_uI4NQlwfyKJpUqfqudeDjnduCHcpn9MrsKcB6SxjUQJ9A9gnIVJdeMGjk8dO4ORHOxGlnk8iAXxy-1X4bEY5i9nSHD6HOzX8GzdRjlvBaspOlfWzS7kfLyuE-ZjJ_G7dvqUEm1VK8c_W8k9o8Iz1otOYq-altLLOmV0_MzwhR3MYBZIwyXGb71wRelEGVjjBG84ZXP0S73phER0EX0mWc0ZcUVr8c0g_LLaoPJSh4tGW7Ymsh75pPwBUThsfn8pU0EOR4BfPYcxT0uCRomIpjdeqHlL3DzYPhYX-9xSp_9KyTvb-eu4WMYUSpcuXZ5XnXf0obp-P3TPLDFow",
+      "thumbnail": "https://cdn4.telesco.pe/file/fRiuKmUHJZssYIrxCDtSLLcdJL02Xl1g4wRGZbCrDNd717oi7ZZvkSaNrPTjRly8jTSyHiFRVbJdqRtKbITPDe0V1IaIgT6JAR069XNrBvwVZ4aCPSV2fYM3LtM6O4ykkJRDl4TLFhfBwU2xBWh8cw4O5BZm-Dci1pU-5O_E59w8e-k2IfZpJADe7HHG7YwutDBUffD6sGNdqCZd0JSE1zyDz0YXHyfHJpjquuVBDFhQIAeli7nAlauxfz_6Q3J83em__eWpw-NGLvJdKVGvHufpSeqlK7sLkPcSTPHuhuW0Fm7XMq-ao1kxq-i914b_GFTcKu0eq7w6sVKVFEc8xw",
       "categories": [
         "swim"
       ],
@@ -21459,7 +21711,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:553",
-      "thumbnail_url_sha256": "3b8b3fdfb033cfee556920cd5b08aee9998a65163097c0e5a5cb62db1436ee7c",
+      "thumbnail_url_sha256": "8ce5d05afaedf43db06456c8092f61f1105751d90809489f7a0b54f0bc1f7bf1",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21510,7 +21762,7 @@
       "caption": "Бегу, смеюсь — душа поёт, А осень нежно вдаль зовёт. Туман укрыл родные дали, А мы мгновенье счастья поймали! ☀️🍂",
       "date": "2026-10-15T09:10:40+00:00",
       "url": "https://t.me/masik2977/552",
-      "thumbnail": "https://cdn4.telesco.pe/file/Fd5XZFZL5K2qaCemAW6jm0CxYlNUk8jkwZJtkMzYbl7eMdvMooWnDzKw-jTdScpWpCT_Ef1oN0glvFXrsU9QGOB-lIHHISxALLTFYb-XiwpBjIgQ1nwRrCpC7MbtwVp94o5y3uZZSvjIjTSTONSD0UecN4Ak06njCO5hcbMFBf8nkWLNC9a0Y1m4y9n8ZshaYYtZcJCOl9h6ag4-OezvrisQ3aiqf0JMfF52a2BOqZxt-P5dNHPAv7T4QkEPkxFERXBpWPBlcsIjh4Z250MAcimhalOM27LHXXMd5MyjIkDE1WRQWAILRGf4JPJMrUj6R-fGwi0wUVF0akpQsVBKjw",
+      "thumbnail": "https://cdn4.telesco.pe/file/BeRMj-24fghzSw8_wEMpprwZN3BmoPpqnL9dx5ZsxjRQIibbd972vYEN3NKC_XWVV1SOBlF1_MeNTk0m4T1rgGxWSMbVZHEpHDqVeWWcuLnFkP_UJr0vpqwUCNYnwEgmaOzipFg-zigcRo_qMlbGr-gaxjtfB2u_OJqey9rHp6PwtQvPaP-fgfAOOiShvv8w6ecuWJMP3I_-kRfWZbswY2j4d3eNd7RS7TwtkN693cNhL-wszN3o2ER5m_NmrWZ_wqFj6EaAbt6yr--A6PrvWBezxh9oeO2Fcnr-DuP0rxAiFTIwdYT3naDh46HDms44Y6oKQPuEKRDrpqMm9rF6JQ",
       "categories": [
         "run"
       ],
@@ -21527,7 +21779,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:552",
-      "thumbnail_url_sha256": "5bebfce07ee92ed973e87485414e61944a659cdf01e7d9f26c8f901c6eea24b2",
+      "thumbnail_url_sha256": "904f900eb46caabf75af14a198f1ef2f3b703ea29aa7d49e473d1ad8ae200533",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21578,7 +21830,7 @@
       "caption": "49 — и только вперёд! 💪🔥 В душе огонь, в движении — взлёт!",
       "date": "2026-10-14T13:31:44+00:00",
       "url": "https://t.me/masik2977/551",
-      "thumbnail": "https://cdn4.telesco.pe/file/um2DLVBwOjUQAgXlryr0NQZW_UZy-v8iNeBo3bSXIOfGCwkws3bimh7Vo9dPSt3JAtmxNaCQ03ADW-6jBRAWiayKaxYYecOEeqHX0rD9k2C8Jyc2FJthWrApHShtgjWQK4qhoRQQiXD9sQs4fr_jp3bdeUHJDaP3DYFgZjo8ECHPpXc11wvCshkMDGvH12FGuPBoxEUAFZ3KS6KyXfJuCnu7Nm_GMZY2RsxZn152Sklw77sszCWHwX2D52_naIaUIyNDV0dsGxvCQxlPc5R_StTKkPWiwS0zVdU4KFA8rnHprPFOo3Ax4Xn4lNJSso7iD-QmhytZNrorR4Au7-O5Lg",
+      "thumbnail": "https://cdn4.telesco.pe/file/bTKao_vf2hpWYRPZ8M4p_lInOlxQuLS61mWSu5Cce-eHVbxOKbneQEFEOLhWFuTAdzSTnsKOt1lC6OA0AXldJdTueRkCjt8uucFAJwLPl8drYlWpCvnIw0syY05zt9PYLibrDWND9flaLiUg7jfP5Gh3oTYutnItXK4qJ035-Tyrnmi9HvljQxZ3qB2Z1xQ1FnwrxWVBvZT6htAmEDL9r-O_kSWD-LiKC1lkOmLFMsnVclX-PCHTwoUzIoBGf8oSAP1lRXhTF3_MSSMfKp2cbVKVaMUaeVBBzUjaNNtGvmhbqjxIZ3OS4gXdPR9Vff-vLiVTmd8kVN2xJwFrSpzuHw",
       "categories": [
         "train"
       ],
@@ -21595,7 +21847,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:551",
-      "thumbnail_url_sha256": "278d0ce73c29aa20af553a15af12afd21b4dec49f2d96d8a11725c2332341a2b",
+      "thumbnail_url_sha256": "47cf839e0488228f4ecfe74fb6df67722f4cba21c2a0077ffccc085a320fd6c0",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21646,7 +21898,7 @@
       "caption": "Не жалей о том, что было, Всё начать тебе по силам. С малого свой путь начни, Себя цени и жизнь люби! ❤️",
       "date": "2026-10-14T09:20:56+00:00",
       "url": "https://t.me/masik2977/550",
-      "thumbnail": "https://cdn4.telesco.pe/file/OZnb9waqTp7Kun2_g0Ms12xLFXosdryOdGxH_sTyPb6vrJ3AZ3N4gRq7U5F5MP87KUu2VVaObypoeQTOCt8DLirxyqXnBtfXu8A_yXCvP7t8x8Dbrtl0nQH5cFUBLCQb5JOvf4whSs1dUsAyBxq0STInGGpED9_haFntCVtlXAVg6dYXmnCfhmzt-cRrPzsqULwUQABZjvdIkbhgb8BBPTTMhBW3RlFrhbE27dDNn2ArjWIjMTtJoBVuW8r06c9yjNEPT-Iev8mB-6PdEzPuxaaYTzppynBEDsGNzcjACpjdDP57om2IRx0spqmygqjQ0GoJXOjgUxpxTUIzv7yfJQ",
+      "thumbnail": "https://cdn4.telesco.pe/file/vpgbHN8ZD0-SMWsB1Zl5dt89nFNZB0PtQfune2oG4rHvIKAUrojvpA_9-HOrcBSkLuquzW1cRfJWvkkLxpDt5crehqL023B2hNtNPMbpanmYI7Xv_0EkweQDoqLN2hzwB25zvLBYdgkorWuESK1LhRskp2SulK2WZXpSDdowAFKZ47T09Dt_OlHON2_CiPrBAOxtyjnsUx6MhbIU36MlNbSgOwJ8kzF8BlZ_6wR7KgHNczNMPvmD6iMiP4KqtH7kvAjLSV_3IHwIKBm6rm4xQdBwIh9YbhduMptjH_P0_Dbal1Q1gUuDIgbP28Zw_UmWjfUMAr76Y7C-38Ssz0W-wQ",
       "categories": [
         "path"
       ],
@@ -21663,7 +21915,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:550",
-      "thumbnail_url_sha256": "94f4ac6438143530b8143b91cd423bc6d88ec2f8c8bbf39aaccdd607680f4e9f",
+      "thumbnail_url_sha256": "125d314e8a19ca06283359287ee4eb43621be10936142108d387d0874078a01d",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21714,7 +21966,7 @@
       "caption": "Вот так встреча утром🙏👌Санек приехал поплавать и зарядится настроением",
       "date": "2026-10-14T04:53:19+00:00",
       "url": "https://t.me/masik2977/549",
-      "thumbnail": "https://cdn4.telesco.pe/file/AFnFtK2AZU4JJXOogqmQcAYOBcBA5mj7ctZkAVpha-ea6HZSdbpSdBRUhPG6YfLpWrqYV9Z4DDq54fsKA2lJJi_Qvp8LhW5ObYtf7yOlka25oSLZaMaNXeO-EQshb8UxHxPvRfuJZsLmUnWdwkkQRp9Q0yGMQGFjl6-tBa1grQg-ME9KwDrfRUhePm3pj36iGljn-VWlfAuNKcRA69yYxsTmhS-IZ9nImADLI_tqvk--tx6GxuGZuvu7hvSb7Vy1182Y3mTma0LtJApBdMDZLZVm_ILDZKPtDNRIp0Ib7MhGadIoV2a4DFm1TTPPMrOwywXU18x1X0W1L7sDnkht3Q",
+      "thumbnail": "https://cdn4.telesco.pe/file/QYS4a-yHfpcrRGNb3fIVUwTduMN9y8M7QGsazQs-j0CJZuVvH7uScmht7w503IZUiR4tcUImzq6qr9RePIhnSNSmS2YX--70CuIj54iFUL1Ichcjkoc6t8wAiz6fb2goM02idXpdBoqBZtuWot9VBVo5tF_BdzkTSBYrbx2HwfZfXW8dg3fhomwToUmFuJVNtZeuLGDE0S2EgQ0zacTCE6bmf02f73FNL9ryKA1ezE0wpYGa_g4Vt2RCdEordHr_xs5QPZpSVDwsB6dapVnHhFKxQFaEQvnJA22DwxSnP9J5zQ89uNOPRhtzT4yhEa4zuqdWNWnVVrGay5yDKh4Jww",
       "categories": [
         "swim"
       ],
@@ -21731,7 +21983,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:549",
-      "thumbnail_url_sha256": "005daec793f2bd9f66e3e3b2f38e15b858b96b7672b37afae6d4b62db6debcac",
+      "thumbnail_url_sha256": "65d9e7fc903535149732708317090f46658c46964c6708a9a149a9d3b8cf86ad",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
@@ -21782,7 +22034,7 @@
       "caption": "",
       "date": "2026-10-12T11:07:24+00:00",
       "url": "https://t.me/masik2977/547",
-      "thumbnail": "https://cdn4.telesco.pe/file/lRtwWWYscDZUINpxqWv1Uk9NLlNncxQC_HgGvXnJffEp5I4jWCdeb1xwSV8NvAKxC4f337QdbEPePLk8k8lk3uNwpCVg7j3U5eN65Rd2dxHtZj-ttkISZGo6eCcBII0-pbk85LRYW3z72Np7gfKCjhd_ZYeS0m4fjlt1drVZdgKHilKS5DGG3cE2a1kBwaChFPv7HICT14sQEgv3LlPbs2KmYxK7Oln5FjIMjhPFT0hDWhn10C913jJp-KDjcBVl3yiWhQJE-shR24qS1vA7ta2IcEGJdsHpQhsOG65_kVTKIsScWEDUm-GdtzAN_uu2yjFcJxgI_2SHezKKlUnyYw",
+      "thumbnail": "https://cdn4.telesco.pe/file/BHh8cuBYdCrhGYIDY7M1GECHzoxIC8NvuXH670XVydv3lH7P9OkpomglTMsBCoFC9uxmewOEbn1aYfU7Gj6rjMNGEdPKRSnMLCoD5emFuBvSp-EEHDiI1VvYcNWSFI_kgznE6iMVzThZuIcqexDubmehKsB_Qs4GUjP0GCOwps6XW9CulZfS3nlalr_dJfAg2QRqw_XnCg2kWh8uuSm3FDSEweQlBvSztUvls9ssCH9WXSwMo2ZJrA0IGLsm8YenxJmCr-njJ-XkiogL6ddn4DImmd7tqYO_hQr2FsixfZwU2a7FNySQmraW4-knXQipdVJouAr5I7izl0CidtP1lQ",
       "categories": [
         "swim"
       ],
@@ -21799,7 +22051,7 @@
         "verified": true
       },
       "thumbnail_owner_uid": "telegram:-1003789866860:547",
-      "thumbnail_url_sha256": "ba251a490afade0be9a91e57dfcc0883d671c9853dc64aa5d060f673334494d0",
+      "thumbnail_url_sha256": "899abd36a7297d94bcd901295692a466c09de1ced921463b069c2c342b9e5e2d",
       "integrity_issues": [],
       "classification": {
         "version": "identity-multilabel-v4",
